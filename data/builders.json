@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-04T20:49:09.079381+00:00",
- "generated_at_cst": "2026-12-05 04:49 CST",
- "latest_activity_at": "2026-12-04T19:37:36Z",
+ "generated_at": "2026-12-05T02:54:03.232105+00:00",
+ "generated_at_cst": "2026-12-05 10:54 CST",
+ "latest_activity_at": "2026-12-04T19:37:57Z",
  "source": "GitHub REST API v3 (public)",
  "builders": [
   {
@@ -24,16 +24,16 @@
    "name": "Zara Zhang",
    "avatar": "https://avatars.githubusercontent.com/u/153693696?v=4",
    "bio": "AI tinkerer",
-   "followers": 15499,
+   "followers": 15500,
    "public_repos": 19,
-   "total_stars": 61665,
+   "total_stars": 61678,
    "repo_count": 18,
    "top_repos": [
     {
      "name": "frontend-slides",
      "url": "https://github.com/zarazhangrui/frontend-slides",
      "desc": "Create beautiful slides on the web using a coding agent's frontend skills",
-     "stars": 33770,
+     "stars": 33780,
      "lang": "JavaScript",
      "pushed_at": "2026-06-23T20:08:19Z"
     },
@@ -41,7 +41,7 @@
      "name": "follow-builders",
      "url": "https://github.com/zarazhangrui/follow-builders",
      "desc": "AI builders digest — monitors top AI builders on X and YouTube podcasts, remixes their content into digestible summaries. Follow builders, not influencers.",
-     "stars": 7216,
+     "stars": 7218,
      "lang": "JavaScript",
      "pushed_at": "2026-12-04T06:30:05Z"
     },
@@ -49,7 +49,7 @@
      "name": "codebase-to-course",
      "url": "https://github.com/zarazhangrui/codebase-to-course",
      "desc": "A Claude Code skill that turns any codebase into a beautiful, interactive single-page HTML course for non-technical vibe coders.",
-     "stars": 5859,
+     "stars": 5857,
      "lang": "CSS",
      "pushed_at": "2026-03-30T18:26:09Z"
     },
@@ -57,7 +57,7 @@
      "name": "beautiful-html-templates",
      "url": "https://github.com/zarazhangrui/beautiful-html-templates",
      "desc": "A library of HTML slide templates designed so any coding agent can pick the right one and produce a beautiful deck on the user's behalf, automatically.",
-     "stars": 5131,
+     "stars": 5132,
      "lang": "HTML",
      "pushed_at": "2026-06-09T23:59:37Z"
     },
@@ -73,15 +73,15 @@
      "name": "youtube-digest",
      "url": "https://github.com/zarazhangrui/youtube-digest",
      "desc": "Turn YouTube videos into deep learning resources with transcripts, bilingual translation, AI overviews, explanations, and notes. Bring your own keys.",
-     "stars": 1845,
+     "stars": 1846,
      "lang": "JavaScript",
      "pushed_at": "2026-08-27T06:04:27Z"
     }
    ],
    "feed": [],
    "ok": true,
-   "delta_stars": 65,
-   "delta_followers": 6
+   "delta_stars": 13,
+   "delta_followers": 1
   },
   {
    "login": "simonw",
@@ -99,16 +99,16 @@
    "name": "Simon Willison",
    "avatar": "https://avatars.githubusercontent.com/u/9599?v=4",
    "bio": "",
-   "followers": 18202,
+   "followers": 18204,
    "public_repos": 1002,
-   "total_stars": 40162,
+   "total_stars": 40168,
    "repo_count": 95,
    "top_repos": [
     {
      "name": "llm",
      "url": "https://github.com/simonw/llm",
      "desc": "Access large language models from the command-line",
-     "stars": 12924,
+     "stars": 12930,
      "lang": "Python",
      "pushed_at": "2026-12-04T06:42:31Z"
     },
@@ -116,7 +116,7 @@
      "name": "datasette",
      "url": "https://github.com/simonw/datasette",
      "desc": "An open source multi-tool for exploring and publishing data",
-     "stars": 11779,
+     "stars": 11781,
      "lang": "Python",
      "pushed_at": "2026-12-04T14:15:11Z"
     },
@@ -124,7 +124,7 @@
      "name": "shot-scraper",
      "url": "https://github.com/simonw/shot-scraper",
      "desc": "A CLI utility for taking screenshots of websites, recording video demos and scraping sites using JavaScript",
-     "stars": 2620,
+     "stars": 2619,
      "lang": "Python",
      "pushed_at": "2026-10-14T03:21:49Z"
     },
@@ -132,7 +132,7 @@
      "name": "sqlite-utils",
      "url": "https://github.com/simonw/sqlite-utils",
      "desc": "Python CLI utility and library for manipulating SQLite databases",
-     "stars": 2298,
+     "stars": 2299,
      "lang": "Python",
      "pushed_at": "2026-12-04T16:22:13Z"
     },
@@ -244,8 +244,8 @@
     }
    ],
    "ok": true,
-   "delta_stars": 25,
-   "delta_followers": 12
+   "delta_stars": 6,
+   "delta_followers": 2
   },
   {
    "login": "karpathy",
@@ -263,16 +263,16 @@
    "name": "Andrej",
    "avatar": "https://avatars.githubusercontent.com/u/241138?v=4",
    "bio": "I like to train Deep Neural Nets on large datasets.",
-   "followers": 235955,
+   "followers": 235974,
    "public_repos": 63,
-   "total_stars": 510951,
+   "total_stars": 510993,
    "repo_count": 54,
    "top_repos": [
     {
      "name": "autoresearch",
      "url": "https://github.com/karpathy/autoresearch",
      "desc": "AI agents running research on single-GPU nanochat training automatically",
-     "stars": 101124,
+     "stars": 101150,
      "lang": "Python",
      "pushed_at": "2026-03-26T00:07:37Z"
     },
@@ -280,7 +280,7 @@
      "name": "nanoGPT",
      "url": "https://github.com/karpathy/nanoGPT",
      "desc": "The simplest, fastest repository for training/finetuning medium-sized GPTs.",
-     "stars": 65340,
+     "stars": 65342,
      "lang": "Python",
      "pushed_at": "2025-11-12T19:52:34Z"
     },
@@ -288,7 +288,7 @@
      "name": "nanochat",
      "url": "https://github.com/karpathy/nanochat",
      "desc": "The best ChatGPT that $100 can buy.",
-     "stars": 61092,
+     "stars": 61096,
      "lang": "Python",
      "pushed_at": "2026-09-07T20:06:43Z"
     },
@@ -312,15 +312,15 @@
      "name": "llm-council",
      "url": "https://github.com/karpathy/llm-council",
      "desc": "LLM Council works together to answer your hardest questions",
-     "stars": 27278,
+     "stars": 27283,
      "lang": "Python",
      "pushed_at": "2025-11-22T23:35:21Z"
     }
    ],
    "feed": [],
    "ok": true,
-   "delta_stars": 134,
-   "delta_followers": 117
+   "delta_stars": 42,
+   "delta_followers": 19
   },
   {
    "login": "mckaywrigley",
@@ -340,14 +340,14 @@
    "bio": "Founder, Takeoff AI. I build AI tools.",
    "followers": 7309,
    "public_repos": 66,
-   "total_stars": 50049,
+   "total_stars": 50045,
    "repo_count": 63,
    "top_repos": [
     {
      "name": "chatbot-ui",
      "url": "https://github.com/mckaywrigley/chatbot-ui",
      "desc": "AI chat for any model.",
-     "stars": 33305,
+     "stars": 33303,
      "lang": "TypeScript",
      "pushed_at": "2024-08-03T00:38:07Z"
     },
@@ -355,7 +355,7 @@
      "name": "ai-code-translator",
      "url": "https://github.com/mckaywrigley/ai-code-translator",
      "desc": "Use AI to translate code from one language to another.",
-     "stars": 4158,
+     "stars": 4157,
      "lang": "TypeScript",
      "pushed_at": "2023-12-21T00:19:08Z"
     },
@@ -387,7 +387,7 @@
      "name": "chatbot-ui-lite",
      "url": "https://github.com/mckaywrigley/chatbot-ui-lite",
      "desc": "",
-     "stars": 971,
+     "stars": 970,
      "lang": "TypeScript",
      "pushed_at": "2023-04-24T23:54:23Z"
     }
@@ -409,7 +409,7 @@
     }
    ],
    "ok": true,
-   "delta_stars": 0,
+   "delta_stars": -4,
    "delta_followers": 0
   },
   {
@@ -430,14 +430,14 @@
    "bio": "My heart is open source 💕",
    "followers": 4612,
    "public_repos": 373,
-   "total_stars": 35609,
+   "total_stars": 35608,
    "repo_count": 69,
    "top_repos": [
     {
      "name": "agentic",
      "url": "https://github.com/transitive-bullshit/agentic",
      "desc": "Your API ⇒ Paid MCP. Instantly.",
-     "stars": 18075,
+     "stars": 18074,
      "lang": "TypeScript",
      "pushed_at": "2026-02-11T04:50:03Z"
     },
@@ -576,7 +576,7 @@
     }
    ],
    "ok": true,
-   "delta_stars": 2,
+   "delta_stars": -1,
    "delta_followers": 0
   },
   {
@@ -597,7 +597,7 @@
    "bio": "building @dubinc | prev: @vercel",
    "followers": 6187,
    "public_repos": 108,
-   "total_stars": 24645,
+   "total_stars": 24644,
    "repo_count": 35,
    "top_repos": [
     {
@@ -628,7 +628,7 @@
      "name": "extrapolate",
      "url": "https://github.com/steven-tey/extrapolate",
      "desc": "Age transformation AI app powered by Next.js, Vercel, Replicate, Upstash, and Cloudflare R2 + Workers.",
-     "stars": 697,
+     "stars": 696,
      "lang": "TypeScript",
      "pushed_at": "2024-12-15T18:24:02Z"
     },
@@ -650,6 +650,13 @@
     }
    ],
    "feed": [
+    {
+     "type": "DeleteEvent",
+     "label": "DeleteEvent",
+     "repo": "dubinc/docs",
+     "at": "2026-12-04T19:37:57Z",
+     "detail": ""
+    },
     {
      "type": "PullRequestReviewEvent",
      "label": "PullRequestReviewEvent",
@@ -730,24 +737,16 @@
      "repo": "dubinc/docs",
      "at": "2026-11-28T01:53:20Z",
      "detail": ""
-    },
-    {
-     "type": "PushEvent",
-     "label": "推送提交",
-     "repo": "dubinc/docs",
-     "at": "2026-11-26T18:59:03Z",
-     "detail": "",
-     "count": 0
     }
    ],
    "ok": true,
-   "delta_stars": 0,
-   "delta_followers": 2
+   "delta_stars": -1,
+   "delta_followers": 0
   }
  ],
  "totals": {
   "builders": 6,
-  "stars": 723081,
+  "stars": 723136,
   "events": 38
  }
 }
