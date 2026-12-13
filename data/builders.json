@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-13T05:57:19.340981+00:00",
- "generated_at_cst": "2026-12-13 13:57 CST",
- "latest_activity_at": "2026-12-13T04:27:51Z",
+ "generated_at": "2026-12-13T21:31:58.998906+00:00",
+ "generated_at_cst": "2026-12-14 05:31 CST",
+ "latest_activity_at": "2026-12-13T18:07:08Z",
  "source": "GitHub REST API v3 (public)",
  "builders": [
   {
@@ -24,16 +24,16 @@
    "name": "Zara Zhang",
    "avatar": "https://avatars.githubusercontent.com/u/153693696?v=4",
    "bio": "AI tinkerer",
-   "followers": 15614,
+   "followers": 15622,
    "public_repos": 19,
-   "total_stars": 62497,
+   "total_stars": 62555,
    "repo_count": 18,
    "top_repos": [
     {
      "name": "frontend-slides",
      "url": "https://github.com/zarazhangrui/frontend-slides",
      "desc": "Create beautiful slides on the web using a coding agent's frontend skills",
-     "stars": 34381,
+     "stars": 34425,
      "lang": "JavaScript",
      "pushed_at": "2026-06-23T20:08:19Z"
     },
@@ -41,15 +41,15 @@
      "name": "follow-builders",
      "url": "https://github.com/zarazhangrui/follow-builders",
      "desc": "AI builders digest — monitors top AI builders on X and YouTube podcasts, remixes their content into digestible summaries. Follow builders, not influencers.",
-     "stars": 7275,
+     "stars": 7279,
      "lang": "JavaScript",
-     "pushed_at": "2026-12-12T06:33:05Z"
+     "pushed_at": "2026-12-13T06:33:14Z"
     },
     {
      "name": "codebase-to-course",
      "url": "https://github.com/zarazhangrui/codebase-to-course",
      "desc": "A Claude Code skill that turns any codebase into a beautiful, interactive single-page HTML course for non-technical vibe coders.",
-     "stars": 5881,
+     "stars": 5884,
      "lang": "CSS",
      "pushed_at": "2026-03-30T18:26:09Z"
     },
@@ -57,7 +57,7 @@
      "name": "beautiful-html-templates",
      "url": "https://github.com/zarazhangrui/beautiful-html-templates",
      "desc": "A library of HTML slide templates designed so any coding agent can pick the right one and produce a beautiful deck on the user's behalf, automatically.",
-     "stars": 5183,
+     "stars": 5187,
      "lang": "HTML",
      "pushed_at": "2026-06-09T23:59:37Z"
     },
@@ -65,7 +65,7 @@
      "name": "lark-coding-agent-bridge",
      "url": "https://github.com/zarazhangrui/lark-coding-agent-bridge",
      "desc": "Bot that bridges Feishu/Lark messenger with a local Claude Code or Codex CLI. Streaming cards, per-chat sessions, multiple workspaces",
-     "stars": 2900,
+     "stars": 2901,
      "lang": "TypeScript",
      "pushed_at": "2026-08-31T12:16:43Z"
     },
@@ -80,7 +80,7 @@
    ],
    "feed": [],
    "ok": true,
-   "delta_stars": 30,
+   "delta_stars": 58,
    "delta_followers": 8
   },
   {
@@ -99,16 +99,16 @@
    "name": "Simon Willison",
    "avatar": "https://avatars.githubusercontent.com/u/9599?v=4",
    "bio": "",
-   "followers": 18320,
+   "followers": 18336,
    "public_repos": 1005,
-   "total_stars": 40495,
+   "total_stars": 40516,
    "repo_count": 94,
    "top_repos": [
     {
      "name": "llm",
      "url": "https://github.com/simonw/llm",
      "desc": "Access large language models from the command-line",
-     "stars": 13009,
+     "stars": 13015,
      "lang": "Python",
      "pushed_at": "2026-12-12T01:19:12Z"
     },
@@ -116,15 +116,15 @@
      "name": "datasette",
      "url": "https://github.com/simonw/datasette",
      "desc": "An open source multi-tool for exploring and publishing data",
-     "stars": 11886,
+     "stars": 11889,
      "lang": "Python",
-     "pushed_at": "2026-12-11T13:03:29Z"
+     "pushed_at": "2026-12-13T10:52:20Z"
     },
     {
      "name": "shot-scraper",
      "url": "https://github.com/simonw/shot-scraper",
      "desc": "A CLI utility for taking screenshots of websites, recording video demos and scraping sites using JavaScript",
-     "stars": 2622,
+     "stars": 2623,
      "lang": "Python",
      "pushed_at": "2026-12-07T21:52:16Z"
     },
@@ -132,7 +132,7 @@
      "name": "sqlite-utils",
      "url": "https://github.com/simonw/sqlite-utils",
      "desc": "Python CLI utility and library for manipulating SQLite databases",
-     "stars": 2354,
+     "stars": 2359,
      "lang": "Python",
      "pushed_at": "2026-12-10T23:17:17Z"
     },
@@ -142,7 +142,7 @@
      "desc": "Assorted useful tools, almost entirely generated using LLMs",
      "stars": 1956,
      "lang": "HTML",
-     "pushed_at": "2026-12-07T18:01:22Z"
+     "pushed_at": "2026-12-13T18:27:04Z"
     },
     {
      "name": "til",
@@ -155,100 +155,100 @@
    ],
    "feed": [
     {
-     "type": "PullRequestEvent",
-     "label": "处理 PR",
-     "repo": "datasette/datasette-mcp",
-     "at": "2026-12-13T04:27:51Z",
-     "detail": "merged · "
-    },
-    {
-     "type": "PullRequestEvent",
-     "label": "处理 PR",
+     "type": "CreateEvent",
+     "label": "新建仓库/分支",
      "repo": "simonw/battledrones",
-     "at": "2026-12-13T03:02:24Z",
-     "detail": "opened · "
-    },
-    {
-     "type": "ReleaseEvent",
-     "label": "发布版本",
-     "repo": "datasette/datasette-auth-atproto",
-     "at": "2026-12-12T23:35:39Z",
-     "detail": "0.1"
-    },
-    {
-     "type": "PushEvent",
-     "label": "推送提交",
-     "repo": "simonw/sqlite-utils",
-     "at": "2026-12-10T23:10:21Z",
-     "detail": "",
-     "count": 0
-    },
-    {
-     "type": "PushEvent",
-     "label": "推送提交",
-     "repo": "simonw/sqlite-utils",
-     "at": "2026-12-10T22:58:08Z",
-     "detail": "",
-     "count": 0
-    },
-    {
-     "type": "PushEvent",
-     "label": "推送提交",
-     "repo": "simonw/sqlite-utils",
-     "at": "2026-12-10T21:45:08Z",
-     "detail": "",
-     "count": 0
-    },
-    {
-     "type": "PushEvent",
-     "label": "推送提交",
-     "repo": "simonw/sqlite-utils",
-     "at": "2026-12-10T22:33:55Z",
-     "detail": "",
-     "count": 0
-    },
-    {
-     "type": "PublicEvent",
-     "label": "仓库转公开",
-     "repo": "simonw/zero-likes",
-     "at": "2026-12-12T18:36:52Z",
-     "detail": ""
+     "at": "2026-12-13T03:01:27Z",
+     "detail": "branch codex/afterglow"
     },
     {
      "type": "PushEvent",
      "label": "推送提交",
      "repo": "simonw/datasette.io",
-     "at": "2026-12-12T00:18:12Z",
+     "at": "2026-12-13T00:42:59Z",
      "detail": "",
      "count": 0
     },
     {
      "type": "PushEvent",
      "label": "推送提交",
+     "repo": "simonw/datasette.io",
+     "at": "2026-12-13T00:54:28Z",
+     "detail": "",
+     "count": 0
+    },
+    {
+     "type": "PullRequestEvent",
+     "label": "处理 PR",
+     "repo": "simonw/datasette-lite",
+     "at": "2026-12-13T18:07:08Z",
+     "detail": "merged · "
+    },
+    {
+     "type": "PushEvent",
+     "label": "推送提交",
+     "repo": "simonw/datasette-graphql",
+     "at": "2026-12-11T17:50:29Z",
+     "detail": "",
+     "count": 0
+    },
+    {
+     "type": "PullRequestEvent",
+     "label": "处理 PR",
+     "repo": "simonw/datasette-lite",
+     "at": "2026-12-13T17:17:56Z",
+     "detail": "opened · "
+    },
+    {
+     "type": "CreateEvent",
+     "label": "新建仓库/分支",
      "repo": "datasette/datasette-agent",
-     "at": "2026-12-11T17:29:12Z",
-     "detail": "",
-     "count": 0
-    },
-    {
-     "type": "DeleteEvent",
-     "label": "DeleteEvent",
-     "repo": "simonw/datasette",
-     "at": "2026-12-11T02:37:11Z",
-     "detail": ""
+     "at": "2026-12-11T16:52:03Z",
+     "detail": "branch panel-bfcache-loading"
     },
     {
      "type": "PushEvent",
      "label": "推送提交",
-     "repo": "simonw/llm-prices",
-     "at": "2026-12-11T21:06:33Z",
+     "repo": "datasette/datasette-mcp",
+     "at": "2026-12-12T20:52:49Z",
      "detail": "",
      "count": 0
+    },
+    {
+     "type": "PushEvent",
+     "label": "推送提交",
+     "repo": "simonw/zero-likes",
+     "at": "2026-12-12T19:42:06Z",
+     "detail": "",
+     "count": 0
+    },
+    {
+     "type": "PushEvent",
+     "label": "推送提交",
+     "repo": "datasette/datasette-auth-atproto",
+     "at": "2026-12-12T23:33:14Z",
+     "detail": "",
+     "count": 0
+    },
+    {
+     "type": "PushEvent",
+     "label": "推送提交",
+     "repo": "datasette/datasette-auth-atproto",
+     "at": "2026-12-12T23:34:15Z",
+     "detail": "",
+     "count": 0
+    },
+    {
+     "type": "PullRequestEvent",
+     "label": "处理 PR",
+     "repo": "simonw/datasette",
+     "at": "2026-12-13T10:52:18Z",
+     "detail": "merged · "
     }
    ],
    "ok": true,
-   "delta_stars": 22,
-   "delta_followers": 14
+   "delta_stars": 21,
+   "delta_followers": 16
   },
   {
    "login": "karpathy",
@@ -266,16 +266,16 @@
    "name": "Andrej",
    "avatar": "https://avatars.githubusercontent.com/u/241138?v=4",
    "bio": "I like to train Deep Neural Nets on large datasets.",
-   "followers": 237483,
+   "followers": 237601,
    "public_repos": 63,
-   "total_stars": 513295,
+   "total_stars": 513482,
    "repo_count": 54,
    "top_repos": [
     {
      "name": "autoresearch",
      "url": "https://github.com/karpathy/autoresearch",
      "desc": "AI agents running research on single-GPU nanochat training automatically",
-     "stars": 102127,
+     "stars": 102181,
      "lang": "Python",
      "pushed_at": "2026-03-26T00:07:37Z"
     },
@@ -283,7 +283,7 @@
      "name": "nanoGPT",
      "url": "https://github.com/karpathy/nanoGPT",
      "desc": "The simplest, fastest repository for training/finetuning medium-sized GPTs.",
-     "stars": 65543,
+     "stars": 65564,
      "lang": "Python",
      "pushed_at": "2025-11-12T19:52:34Z"
     },
@@ -291,7 +291,7 @@
      "name": "nanochat",
      "url": "https://github.com/karpathy/nanochat",
      "desc": "The best ChatGPT that $100 can buy.",
-     "stars": 61285,
+     "stars": 61292,
      "lang": "Python",
      "pushed_at": "2026-09-07T20:06:43Z"
     },
@@ -299,7 +299,7 @@
      "name": "LLM101n",
      "url": "https://github.com/karpathy/LLM101n",
      "desc": "LLM101n: Let's build a Storyteller",
-     "stars": 37498,
+     "stars": 37497,
      "lang": null,
      "pushed_at": "2024-08-01T01:20:33Z"
     },
@@ -307,7 +307,7 @@
      "name": "llm.c",
      "url": "https://github.com/karpathy/llm.c",
      "desc": "LLM training in simple, raw C/CUDA",
-     "stars": 31691,
+     "stars": 31697,
      "lang": "Cuda",
      "pushed_at": "2025-06-26T17:03:40Z"
     },
@@ -315,15 +315,15 @@
      "name": "llm-council",
      "url": "https://github.com/karpathy/llm-council",
      "desc": "LLM Council works together to answer your hardest questions",
-     "stars": 27580,
+     "stars": 27600,
      "lang": "Python",
      "pushed_at": "2025-11-22T23:35:21Z"
     }
    ],
    "feed": [],
    "ok": true,
-   "delta_stars": 170,
-   "delta_followers": 111
+   "delta_stars": 187,
+   "delta_followers": 118
   },
   {
    "login": "mckaywrigley",
@@ -341,16 +341,16 @@
    "name": "Mckay Wrigley",
    "avatar": "https://avatars.githubusercontent.com/u/29221284?v=4",
    "bio": "Founder, Takeoff AI. I build AI tools.",
-   "followers": 7322,
+   "followers": 7321,
    "public_repos": 66,
-   "total_stars": 50032,
+   "total_stars": 50033,
    "repo_count": 63,
    "top_repos": [
     {
      "name": "chatbot-ui",
      "url": "https://github.com/mckaywrigley/chatbot-ui",
      "desc": "AI chat for any model.",
-     "stars": 33288,
+     "stars": 33289,
      "lang": "TypeScript",
      "pushed_at": "2024-08-03T00:38:07Z"
     },
@@ -433,8 +433,8 @@
     }
    ],
    "ok": true,
-   "delta_stars": 0,
-   "delta_followers": 0
+   "delta_stars": 1,
+   "delta_followers": -1
   },
   {
    "login": "transitive-bullshit",
@@ -709,13 +709,13 @@
     }
    ],
    "ok": true,
-   "delta_stars": -1,
-   "delta_followers": 2
+   "delta_stars": 0,
+   "delta_followers": 0
   }
  ],
  "totals": {
   "builders": 6,
-  "stars": 726591,
+  "stars": 726858,
   "events": 34
  }
 }
