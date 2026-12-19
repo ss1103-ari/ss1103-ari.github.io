@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-19T17:02:31.694661+00:00",
- "generated_at_cst": "2026-12-20 01:02 CST",
- "latest_activity_at": "2026-12-19T15:01:31Z",
+ "generated_at": "2026-12-19T21:16:15.502165+00:00",
+ "generated_at_cst": "2026-12-20 05:16 CST",
+ "latest_activity_at": "2026-12-19T19:44:25Z",
  "source": "GitHub REST API v3 (public)",
  "builders": [
   {
@@ -24,16 +24,16 @@
    "name": "Zara Zhang",
    "avatar": "https://avatars.githubusercontent.com/u/153693696?v=4",
    "bio": "AI tinkerer",
-   "followers": 15692,
+   "followers": 15693,
    "public_repos": 19,
-   "total_stars": 63027,
+   "total_stars": 63035,
    "repo_count": 18,
    "top_repos": [
     {
      "name": "frontend-slides",
      "url": "https://github.com/zarazhangrui/frontend-slides",
      "desc": "Create beautiful slides on the web using a coding agent's frontend skills",
-     "stars": 34770,
+     "stars": 34777,
      "lang": "JavaScript",
      "pushed_at": "2026-06-23T20:08:19Z"
     },
@@ -41,7 +41,7 @@
      "name": "follow-builders",
      "url": "https://github.com/zarazhangrui/follow-builders",
      "desc": "AI builders digest — monitors top AI builders on X and YouTube podcasts, remixes their content into digestible summaries. Follow builders, not influencers.",
-     "stars": 7303,
+     "stars": 7304,
      "lang": "JavaScript",
      "pushed_at": "2026-12-19T06:25:07Z"
     },
@@ -80,8 +80,8 @@
    ],
    "feed": [],
    "ok": true,
-   "delta_stars": 20,
-   "delta_followers": 2
+   "delta_stars": 8,
+   "delta_followers": 1
   },
   {
    "login": "simonw",
@@ -99,9 +99,9 @@
    "name": "Simon Willison",
    "avatar": "https://avatars.githubusercontent.com/u/9599?v=4",
    "bio": "",
-   "followers": 18467,
+   "followers": 18473,
    "public_repos": 1007,
-   "total_stars": 40514,
+   "total_stars": 40516,
    "repo_count": 95,
    "top_repos": [
     {
@@ -116,7 +116,7 @@
      "name": "datasette",
      "url": "https://github.com/simonw/datasette",
      "desc": "An open source multi-tool for exploring and publishing data",
-     "stars": 11835,
+     "stars": 11837,
      "lang": "Python",
      "pushed_at": "2026-12-18T16:07:56Z"
     },
@@ -154,6 +154,43 @@
     }
    ],
    "feed": [
+    {
+     "type": "PullRequestEvent",
+     "label": "处理 PR",
+     "repo": "simonw/datasette-lite",
+     "at": "2026-12-19T19:44:25Z",
+     "detail": "merged · "
+    },
+    {
+     "type": "PullRequestEvent",
+     "label": "处理 PR",
+     "repo": "simonw/datasette-lite",
+     "at": "2026-12-19T19:43:17Z",
+     "detail": "opened · "
+    },
+    {
+     "type": "CreateEvent",
+     "label": "新建仓库/分支",
+     "repo": "simonw/ijson-pyodide",
+     "at": "2026-12-18T16:34:13Z",
+     "detail": "branch main"
+    },
+    {
+     "type": "PushEvent",
+     "label": "推送提交",
+     "repo": "simonw/datasette",
+     "at": "2026-12-18T16:07:57Z",
+     "detail": "",
+     "count": 0
+    },
+    {
+     "type": "PushEvent",
+     "label": "推送提交",
+     "repo": "simonw/tools",
+     "at": "2026-12-17T23:23:16Z",
+     "detail": "",
+     "count": 0
+    },
     {
      "type": "PushEvent",
      "label": "推送提交",
@@ -206,50 +243,11 @@
      "at": "2026-12-18T16:35:47Z",
      "detail": "",
      "count": 0
-    },
-    {
-     "type": "PushEvent",
-     "label": "推送提交",
-     "repo": "datasette/datasette-import-from-url",
-     "at": "2026-12-18T16:27:09Z",
-     "detail": "",
-     "count": 0
-    },
-    {
-     "type": "PushEvent",
-     "label": "推送提交",
-     "repo": "datasette/datasette-enrichments-json",
-     "at": "2026-12-18T15:38:24Z",
-     "detail": "",
-     "count": 0
-    },
-    {
-     "type": "PushEvent",
-     "label": "推送提交",
-     "repo": "datasette/datasette-unsafe-root-for-all",
-     "at": "2026-12-18T15:05:26Z",
-     "detail": "",
-     "count": 0
-    },
-    {
-     "type": "DeleteEvent",
-     "label": "DeleteEvent",
-     "repo": "datasette/datasette-unsafe-root-for-all",
-     "at": "2026-12-18T14:51:54Z",
-     "detail": ""
-    },
-    {
-     "type": "PushEvent",
-     "label": "推送提交",
-     "repo": "datasette/datasette-unsafe-root-for-all",
-     "at": "2026-12-18T14:50:51Z",
-     "detail": "",
-     "count": 0
     }
    ],
    "ok": true,
    "delta_stars": 2,
-   "delta_followers": 8
+   "delta_followers": 6
   },
   {
    "login": "karpathy",
@@ -267,16 +265,16 @@
    "name": "Andrej",
    "avatar": "https://avatars.githubusercontent.com/u/241138?v=4",
    "bio": "I like to train Deep Neural Nets on large datasets.",
-   "followers": 238689,
+   "followers": 238709,
    "public_repos": 63,
-   "total_stars": 514778,
+   "total_stars": 514820,
    "repo_count": 54,
    "top_repos": [
     {
      "name": "autoresearch",
      "url": "https://github.com/karpathy/autoresearch",
      "desc": "AI agents running research on single-GPU nanochat training automatically",
-     "stars": 102597,
+     "stars": 102608,
      "lang": "Python",
      "pushed_at": "2026-03-26T00:07:37Z"
     },
@@ -284,7 +282,7 @@
      "name": "nanoGPT",
      "url": "https://github.com/karpathy/nanoGPT",
      "desc": "The simplest, fastest repository for training/finetuning medium-sized GPTs.",
-     "stars": 65730,
+     "stars": 65733,
      "lang": "Python",
      "pushed_at": "2025-11-12T19:52:34Z"
     },
@@ -292,7 +290,7 @@
      "name": "nanochat",
      "url": "https://github.com/karpathy/nanochat",
      "desc": "The best ChatGPT that $100 can buy.",
-     "stars": 61420,
+     "stars": 61423,
      "lang": "Python",
      "pushed_at": "2026-09-07T20:06:43Z"
     },
@@ -308,7 +306,7 @@
      "name": "llm.c",
      "url": "https://github.com/karpathy/llm.c",
      "desc": "LLM training in simple, raw C/CUDA",
-     "stars": 31748,
+     "stars": 31749,
      "lang": "Cuda",
      "pushed_at": "2025-06-26T17:03:40Z"
     },
@@ -316,15 +314,15 @@
      "name": "llm-council",
      "url": "https://github.com/karpathy/llm-council",
      "desc": "LLM Council works together to answer your hardest questions",
-     "stars": 27773,
+     "stars": 27776,
      "lang": "Python",
      "pushed_at": "2025-11-22T23:35:21Z"
     }
    ],
    "feed": [],
    "ok": true,
-   "delta_stars": 46,
-   "delta_followers": 35
+   "delta_stars": 42,
+   "delta_followers": 20
   },
   {
    "login": "mckaywrigley",
@@ -342,16 +340,16 @@
    "name": "Mckay Wrigley",
    "avatar": "https://avatars.githubusercontent.com/u/29221284?v=4",
    "bio": "Founder, Takeoff AI. I build AI tools.",
-   "followers": 7324,
+   "followers": 7323,
    "public_repos": 66,
-   "total_stars": 50027,
+   "total_stars": 50028,
    "repo_count": 63,
    "top_repos": [
     {
      "name": "chatbot-ui",
      "url": "https://github.com/mckaywrigley/chatbot-ui",
      "desc": "AI chat for any model.",
-     "stars": 33285,
+     "stars": 33286,
      "lang": "TypeScript",
      "pushed_at": "2024-08-03T00:38:07Z"
     },
@@ -448,8 +446,8 @@
     }
    ],
    "ok": true,
-   "delta_stars": -1,
-   "delta_followers": 1
+   "delta_stars": 1,
+   "delta_followers": -1
   },
   {
    "login": "transitive-bullshit",
@@ -469,7 +467,7 @@
    "bio": "My heart is open source 💕",
    "followers": 4615,
    "public_repos": 373,
-   "total_stars": 35616,
+   "total_stars": 35615,
    "repo_count": 69,
    "top_repos": [
     {
@@ -484,7 +482,7 @@
      "name": "nextjs-notion-starter-kit",
      "url": "https://github.com/transitive-bullshit/nextjs-notion-starter-kit",
      "desc": "Deploy your own Notion-powered website in minutes with Next.js and Vercel.",
-     "stars": 7042,
+     "stars": 7041,
      "lang": "TypeScript",
      "pushed_at": "2026-10-18T14:50:56Z"
     },
@@ -575,7 +573,7 @@
     }
    ],
    "ok": true,
-   "delta_stars": 1,
+   "delta_stars": -1,
    "delta_followers": 0
   },
   {
@@ -746,7 +744,7 @@
  ],
  "totals": {
   "builders": 6,
-  "stars": 728609,
+  "stars": 728661,
   "events": 38
  }
 }
