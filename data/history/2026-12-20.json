@@ -1,20 +1,20 @@
 {
  "date": "2026-12-20",
- "at": "2026-12-20T04:57:50.012844+00:00",
+ "at": "2026-12-20T12:13:31.428380+00:00",
  "stars": {
-  "zarazhangrui": 63050,
+  "zarazhangrui": 63070,
   "simonw": 40518,
-  "karpathy": 514853,
+  "karpathy": 514908,
   "mckaywrigley": 50030,
-  "transitive-bullshit": 35615,
+  "transitive-bullshit": 35616,
   "steven-tey": 24646
  },
  "followers": {
-  "zarazhangrui": 15696,
-  "simonw": 18476,
-  "karpathy": 238747,
+  "zarazhangrui": 15700,
+  "simonw": 18485,
+  "karpathy": 238793,
   "mckaywrigley": 7323,
   "transitive-bullshit": 4615,
-  "steven-tey": 6197
+  "steven-tey": 6196
  }
 }
