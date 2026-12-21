@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-21T15:16:25.993011+00:00",
- "generated_at_cst": "2026-12-21 23:16 CST",
- "latest_activity_at": "2026-12-21T13:03:59Z",
+ "generated_at": "2026-12-21T22:39:10.424650+00:00",
+ "generated_at_cst": "2026-12-22 06:39 CST",
+ "latest_activity_at": "2026-12-21T21:21:28Z",
  "source": "GitHub REST API v3 (public)",
  "builders": [
   {
@@ -24,16 +24,16 @@
    "name": "Zara Zhang",
    "avatar": "https://avatars.githubusercontent.com/u/153693696?v=4",
    "bio": "AI tinkerer",
-   "followers": 15709,
+   "followers": 15711,
    "public_repos": 19,
-   "total_stars": 63157,
+   "total_stars": 63169,
    "repo_count": 18,
    "top_repos": [
     {
      "name": "frontend-slides",
      "url": "https://github.com/zarazhangrui/frontend-slides",
      "desc": "Create beautiful slides on the web using a coding agent's frontend skills",
-     "stars": 34866,
+     "stars": 34875,
      "lang": "JavaScript",
      "pushed_at": "2026-06-23T20:08:19Z"
     },
@@ -41,7 +41,7 @@
      "name": "follow-builders",
      "url": "https://github.com/zarazhangrui/follow-builders",
      "desc": "AI builders digest — monitors top AI builders on X and YouTube podcasts, remixes their content into digestible summaries. Follow builders, not influencers.",
-     "stars": 7314,
+     "stars": 7315,
      "lang": "JavaScript",
      "pushed_at": "2026-12-21T06:36:08Z"
     },
@@ -49,7 +49,7 @@
      "name": "codebase-to-course",
      "url": "https://github.com/zarazhangrui/codebase-to-course",
      "desc": "A Claude Code skill that turns any codebase into a beautiful, interactive single-page HTML course for non-technical vibe coders.",
-     "stars": 5905,
+     "stars": 5906,
      "lang": "CSS",
      "pushed_at": "2026-03-30T18:26:09Z"
     },
@@ -80,8 +80,8 @@
    ],
    "feed": [],
    "ok": true,
-   "delta_stars": 42,
-   "delta_followers": 4
+   "delta_stars": 12,
+   "delta_followers": 2
   },
   {
    "login": "simonw",
@@ -99,16 +99,16 @@
    "name": "Simon Willison",
    "avatar": "https://avatars.githubusercontent.com/u/9599?v=4",
    "bio": "",
-   "followers": 18514,
+   "followers": 18525,
    "public_repos": 1007,
-   "total_stars": 40533,
+   "total_stars": 40621,
    "repo_count": 95,
    "top_repos": [
     {
      "name": "llm",
      "url": "https://github.com/simonw/llm",
      "desc": "Access large language models from the command-line",
-     "stars": 12980,
+     "stars": 12981,
      "lang": "Python",
      "pushed_at": "2026-12-14T15:48:15Z"
     },
@@ -116,7 +116,7 @@
      "name": "datasette",
      "url": "https://github.com/simonw/datasette",
      "desc": "An open source multi-tool for exploring and publishing data",
-     "stars": 11841,
+     "stars": 11842,
      "lang": "Python",
      "pushed_at": "2026-12-18T16:07:56Z"
     },
@@ -124,7 +124,7 @@
      "name": "shot-scraper",
      "url": "https://github.com/simonw/shot-scraper",
      "desc": "A CLI utility for taking screenshots of websites, recording video demos and scraping sites using JavaScript",
-     "stars": 2646,
+     "stars": 2647,
      "lang": "Python",
      "pushed_at": "2026-12-07T21:52:16Z"
     },
@@ -148,12 +148,49 @@
      "name": "til",
      "url": "https://github.com/simonw/til",
      "desc": "Today I Learned",
-     "stars": 1478,
+     "stars": 1479,
      "lang": "HTML",
      "pushed_at": "2026-10-06T19:09:04Z"
     }
    ],
    "feed": [
+    {
+     "type": "PullRequestEvent",
+     "label": "处理 PR",
+     "repo": "simonw/llm-anthropic",
+     "at": "2026-12-21T21:21:28Z",
+     "detail": "opened · "
+    },
+    {
+     "type": "PushEvent",
+     "label": "推送提交",
+     "repo": "simonw/datasette.io",
+     "at": "2026-12-20T00:15:41Z",
+     "detail": "",
+     "count": 0
+    },
+    {
+     "type": "PullRequestEvent",
+     "label": "处理 PR",
+     "repo": "simonw/datasette-ripgrep",
+     "at": "2026-12-21T17:50:45Z",
+     "detail": "merged · "
+    },
+    {
+     "type": "PullRequestEvent",
+     "label": "处理 PR",
+     "repo": "simonw/datasette-ripgrep",
+     "at": "2026-12-21T17:47:46Z",
+     "detail": "opened · "
+    },
+    {
+     "type": "PushEvent",
+     "label": "推送提交",
+     "repo": "datasette/datasette-unsafe-root-for-all",
+     "at": "2026-12-20T17:33:24Z",
+     "detail": "",
+     "count": 0
+    },
     {
      "type": "PushEvent",
      "label": "推送提交",
@@ -203,47 +240,10 @@
      "repo": "datasette/datasette-files",
      "at": "2026-12-21T04:54:04Z",
      "detail": "labeled · Default BLOB storage"
-    },
-    {
-     "type": "IssuesEvent",
-     "label": "处理 issue",
-     "repo": "datasette/datasette-files",
-     "at": "2026-12-21T04:54:04Z",
-     "detail": "opened · Default BLOB storage"
-    },
-    {
-     "type": "PullRequestEvent",
-     "label": "处理 PR",
-     "repo": "datasette/datasette-files",
-     "at": "2026-12-21T04:52:19Z",
-     "detail": "opened · "
-    },
-    {
-     "type": "PushEvent",
-     "label": "推送提交",
-     "repo": "simonw/datasette.io",
-     "at": "2026-12-18T21:36:23Z",
-     "detail": "",
-     "count": 0
-    },
-    {
-     "type": "PushEvent",
-     "label": "推送提交",
-     "repo": "simonw/datasette-lite",
-     "at": "2026-12-18T19:33:57Z",
-     "detail": "",
-     "count": 0
-    },
-    {
-     "type": "IssuesEvent",
-     "label": "处理 issue",
-     "repo": "datasette/datasette-files",
-     "at": "2026-12-21T01:18:38Z",
-     "detail": "labeled · New permissions model: files live in folders (not nested)"
     }
    ],
    "ok": true,
-   "delta_stars": 6,
+   "delta_stars": 88,
    "delta_followers": 11
   },
   {
@@ -262,16 +262,16 @@
    "name": "Andrej",
    "avatar": "https://avatars.githubusercontent.com/u/241138?v=4",
    "bio": "I like to train Deep Neural Nets on large datasets.",
-   "followers": 238981,
+   "followers": 239027,
    "public_repos": 63,
-   "total_stars": 515118,
+   "total_stars": 515162,
    "repo_count": 54,
    "top_repos": [
     {
      "name": "autoresearch",
      "url": "https://github.com/karpathy/autoresearch",
      "desc": "AI agents running research on single-GPU nanochat training automatically",
-     "stars": 102701,
+     "stars": 102718,
      "lang": "Python",
      "pushed_at": "2026-03-26T00:07:37Z"
     },
@@ -279,7 +279,7 @@
      "name": "nanoGPT",
      "url": "https://github.com/karpathy/nanoGPT",
      "desc": "The simplest, fastest repository for training/finetuning medium-sized GPTs.",
-     "stars": 65779,
+     "stars": 65783,
      "lang": "Python",
      "pushed_at": "2025-11-12T19:52:34Z"
     },
@@ -287,7 +287,7 @@
      "name": "nanochat",
      "url": "https://github.com/karpathy/nanochat",
      "desc": "The best ChatGPT that $100 can buy.",
-     "stars": 61451,
+     "stars": 61452,
      "lang": "Python",
      "pushed_at": "2026-09-07T20:06:43Z"
     },
@@ -303,7 +303,7 @@
      "name": "llm.c",
      "url": "https://github.com/karpathy/llm.c",
      "desc": "LLM training in simple, raw C/CUDA",
-     "stars": 31760,
+     "stars": 31758,
      "lang": "Cuda",
      "pushed_at": "2025-06-26T17:03:40Z"
     },
@@ -311,15 +311,15 @@
      "name": "llm-council",
      "url": "https://github.com/karpathy/llm-council",
      "desc": "LLM Council works together to answer your hardest questions",
-     "stars": 27827,
+     "stars": 27838,
      "lang": "Python",
      "pushed_at": "2025-11-22T23:35:21Z"
     }
    ],
    "feed": [],
    "ok": true,
-   "delta_stars": 100,
-   "delta_followers": 70
+   "delta_stars": 44,
+   "delta_followers": 46
   },
   {
    "login": "mckaywrigley",
@@ -339,14 +339,14 @@
    "bio": "Founder, Takeoff AI. I build AI tools.",
    "followers": 7325,
    "public_repos": 66,
-   "total_stars": 50030,
+   "total_stars": 50031,
    "repo_count": 63,
    "top_repos": [
     {
      "name": "chatbot-ui",
      "url": "https://github.com/mckaywrigley/chatbot-ui",
      "desc": "AI chat for any model.",
-     "stars": 33287,
+     "stars": 33288,
      "lang": "TypeScript",
      "pushed_at": "2024-08-03T00:38:07Z"
     },
@@ -444,7 +444,7 @@
    ],
    "ok": true,
    "delta_stars": 1,
-   "delta_followers": 1
+   "delta_followers": 0
   },
   {
    "login": "transitive-bullshit",
@@ -462,16 +462,16 @@
    "name": "Travis Fischer",
    "avatar": "https://avatars.githubusercontent.com/u/552829?v=4",
    "bio": "My heart is open source 💕",
-   "followers": 4613,
+   "followers": 4612,
    "public_repos": 374,
-   "total_stars": 35618,
+   "total_stars": 35617,
    "repo_count": 70,
    "top_repos": [
     {
      "name": "agentic",
      "url": "https://github.com/transitive-bullshit/agentic",
      "desc": "Your API ⇒ Paid MCP. Instantly.",
-     "stars": 18072,
+     "stars": 18071,
      "lang": "TypeScript",
      "pushed_at": "2026-02-11T04:50:03Z"
     },
@@ -518,93 +518,94 @@
    ],
    "feed": [
     {
-     "type": "PullRequestReviewCommentEvent",
-     "label": "PullRequestReviewCommentEvent",
-     "repo": "transitive-bullshit/cultural-alignment",
-     "at": "2026-12-21T13:03:48Z",
-     "detail": ""
+     "type": "PushEvent",
+     "label": "推送提交",
+     "repo": "transitive-bullshit/gta-6-after-hours",
+     "at": "2026-12-20T18:18:45Z",
+     "detail": "",
+     "count": 0
     },
     {
-     "type": "PullRequestReviewEvent",
-     "label": "PullRequestReviewEvent",
-     "repo": "transitive-bullshit/cultural-alignment",
-     "at": "2026-12-21T13:03:59Z",
-     "detail": ""
+     "type": "CreateEvent",
+     "label": "新建仓库/分支",
+     "repo": "transitive-bullshit/personal-site",
+     "at": "2026-12-21T12:56:09Z",
+     "detail": "branch maintenance/config-v3-personal-site"
     },
     {
      "type": "PullRequestEvent",
      "label": "处理 PR",
-     "repo": "transitive-bullshit/skills",
-     "at": "2026-12-21T12:58:38Z",
+     "repo": "transitive-bullshit/doom-or-bloom",
+     "at": "2026-12-21T18:24:33Z",
      "detail": "merged · "
     },
     {
      "type": "PullRequestEvent",
      "label": "处理 PR",
      "repo": "transitive-bullshit/cultural-alignment",
-     "at": "2026-12-21T12:58:37Z",
-     "detail": "opened · "
-    },
-    {
-     "type": "PullRequestEvent",
-     "label": "处理 PR",
-     "repo": "transitive-bullshit/smart-tv-for-real-tho",
-     "at": "2026-12-21T12:58:14Z",
-     "detail": "opened · "
-    },
-    {
-     "type": "PullRequestEvent",
-     "label": "处理 PR",
-     "repo": "NotionX/react-notion-x",
-     "at": "2026-12-21T12:57:49Z",
-     "detail": "opened · "
-    },
-    {
-     "type": "PullRequestEvent",
-     "label": "处理 PR",
-     "repo": "transitive-bullshit/reading-room",
-     "at": "2026-12-21T12:57:45Z",
-     "detail": "opened · "
-    },
-    {
-     "type": "PullRequestEvent",
-     "label": "处理 PR",
-     "repo": "transitive-bullshit/random",
-     "at": "2026-12-21T12:56:48Z",
-     "detail": "opened · "
-    },
-    {
-     "type": "PullRequestEvent",
-     "label": "处理 PR",
-     "repo": "transitive-bullshit/personal-site",
-     "at": "2026-12-21T12:56:30Z",
-     "detail": "opened · "
+     "at": "2026-12-21T18:23:02Z",
+     "detail": "merged · "
     },
     {
      "type": "PullRequestEvent",
      "label": "处理 PR",
      "repo": "transitive-bullshit/gta-6-after-hours",
-     "at": "2026-12-21T12:56:00Z",
-     "detail": "opened · "
+     "at": "2026-12-21T18:22:23Z",
+     "detail": "merged · "
     },
     {
      "type": "PullRequestEvent",
      "label": "处理 PR",
-     "repo": "transitive-bullshit/doom-or-bloom",
-     "at": "2026-12-21T12:55:47Z",
-     "detail": "opened · "
+     "repo": "NotionX/react-notion-x",
+     "at": "2026-12-21T18:21:54Z",
+     "detail": "merged · "
     },
     {
      "type": "PullRequestEvent",
      "label": "处理 PR",
-     "repo": "transitive-bullshit/skills",
-     "at": "2026-12-21T12:53:45Z",
-     "detail": "opened · "
+     "repo": "transitive-bullshit/smart-tv-for-real-tho",
+     "at": "2026-12-21T18:17:26Z",
+     "detail": "merged · "
+    },
+    {
+     "type": "PullRequestEvent",
+     "label": "处理 PR",
+     "repo": "transitive-bullshit/reading-room",
+     "at": "2026-12-21T18:16:45Z",
+     "detail": "merged · "
+    },
+    {
+     "type": "PullRequestEvent",
+     "label": "处理 PR",
+     "repo": "transitive-bullshit/random",
+     "at": "2026-12-21T18:16:03Z",
+     "detail": "merged · "
+    },
+    {
+     "type": "PullRequestEvent",
+     "label": "处理 PR",
+     "repo": "transitive-bullshit/personal-site",
+     "at": "2026-12-21T18:15:38Z",
+     "detail": "merged · "
+    },
+    {
+     "type": "CreateEvent",
+     "label": "新建仓库/分支",
+     "repo": "transitive-bullshit/random",
+     "at": "2026-12-21T12:56:47Z",
+     "detail": "branch maintenance/config-v3-random"
+    },
+    {
+     "type": "CreateEvent",
+     "label": "新建仓库/分支",
+     "repo": "transitive-bullshit/gta-6-after-hours",
+     "at": "2026-12-21T12:55:58Z",
+     "detail": "branch maintenance/config-v3-gta-6-after-hours"
     }
    ],
    "ok": true,
-   "delta_stars": 2,
-   "delta_followers": 0
+   "delta_stars": -1,
+   "delta_followers": -1
   },
   {
    "login": "steven-tey",
@@ -622,7 +623,7 @@
    "name": "Steven Tey",
    "avatar": "https://avatars.githubusercontent.com/u/28986134?v=4",
    "bio": "building @dubinc | prev: @vercel",
-   "followers": 6203,
+   "followers": 6204,
    "public_repos": 108,
    "total_stars": 24648,
    "repo_count": 35,
@@ -768,13 +769,13 @@
     }
    ],
    "ok": true,
-   "delta_stars": 3,
-   "delta_followers": 3
+   "delta_stars": 0,
+   "delta_followers": 1
   }
  ],
  "totals": {
   "builders": 6,
-  "stars": 729104,
+  "stars": 729248,
   "events": 43
  }
 }
