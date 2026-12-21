@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-20T21:35:32.424507+00:00",
- "generated_at_cst": "2026-12-21 05:35 CST",
- "latest_activity_at": "2026-12-20T16:29:30Z",
+ "generated_at": "2026-12-21T05:38:09.845320+00:00",
+ "generated_at_cst": "2026-12-21 13:38 CST",
+ "latest_activity_at": "2026-12-21T05:08:40Z",
  "source": "GitHub REST API v3 (public)",
  "builders": [
   {
@@ -24,16 +24,16 @@
    "name": "Zara Zhang",
    "avatar": "https://avatars.githubusercontent.com/u/153693696?v=4",
    "bio": "AI tinkerer",
-   "followers": 15700,
+   "followers": 15705,
    "public_repos": 19,
-   "total_stars": 63092,
+   "total_stars": 63115,
    "repo_count": 18,
    "top_repos": [
     {
      "name": "frontend-slides",
      "url": "https://github.com/zarazhangrui/frontend-slides",
      "desc": "Create beautiful slides on the web using a coding agent's frontend skills",
-     "stars": 34822,
+     "stars": 34838,
      "lang": "JavaScript",
      "pushed_at": "2026-06-23T20:08:19Z"
     },
@@ -41,7 +41,7 @@
      "name": "follow-builders",
      "url": "https://github.com/zarazhangrui/follow-builders",
      "desc": "AI builders digest — monitors top AI builders on X and YouTube podcasts, remixes their content into digestible summaries. Follow builders, not influencers.",
-     "stars": 7309,
+     "stars": 7311,
      "lang": "JavaScript",
      "pushed_at": "2026-12-20T06:26:27Z"
     },
@@ -49,7 +49,7 @@
      "name": "codebase-to-course",
      "url": "https://github.com/zarazhangrui/codebase-to-course",
      "desc": "A Claude Code skill that turns any codebase into a beautiful, interactive single-page HTML course for non-technical vibe coders.",
-     "stars": 5901,
+     "stars": 5902,
      "lang": "CSS",
      "pushed_at": "2026-03-30T18:26:09Z"
     },
@@ -57,7 +57,7 @@
      "name": "beautiful-html-templates",
      "url": "https://github.com/zarazhangrui/beautiful-html-templates",
      "desc": "A library of HTML slide templates designed so any coding agent can pick the right one and produce a beautiful deck on the user's behalf, automatically.",
-     "stars": 5225,
+     "stars": 5227,
      "lang": "HTML",
      "pushed_at": "2026-06-09T23:59:37Z"
     },
@@ -80,8 +80,8 @@
    ],
    "feed": [],
    "ok": true,
-   "delta_stars": 6,
-   "delta_followers": 0
+   "delta_stars": 23,
+   "delta_followers": 5
   },
   {
    "login": "simonw",
@@ -99,16 +99,16 @@
    "name": "Simon Willison",
    "avatar": "https://avatars.githubusercontent.com/u/9599?v=4",
    "bio": "",
-   "followers": 18497,
+   "followers": 18503,
    "public_repos": 1007,
-   "total_stars": 40523,
+   "total_stars": 40527,
    "repo_count": 95,
    "top_repos": [
     {
      "name": "llm",
      "url": "https://github.com/simonw/llm",
      "desc": "Access large language models from the command-line",
-     "stars": 12976,
+     "stars": 12977,
      "lang": "Python",
      "pushed_at": "2026-12-14T15:48:15Z"
     },
@@ -116,7 +116,7 @@
      "name": "datasette",
      "url": "https://github.com/simonw/datasette",
      "desc": "An open source multi-tool for exploring and publishing data",
-     "stars": 11839,
+     "stars": 11841,
      "lang": "Python",
      "pushed_at": "2026-12-18T16:07:56Z"
     },
@@ -124,7 +124,7 @@
      "name": "shot-scraper",
      "url": "https://github.com/simonw/shot-scraper",
      "desc": "A CLI utility for taking screenshots of websites, recording video demos and scraping sites using JavaScript",
-     "stars": 2644,
+     "stars": 2645,
      "lang": "Python",
      "pushed_at": "2026-12-07T21:52:16Z"
     },
@@ -155,81 +155,66 @@
    ],
    "feed": [
     {
-     "type": "PushEvent",
-     "label": "推送提交",
-     "repo": "simonw/datasette-lite",
-     "at": "2026-12-19T06:59:52Z",
-     "detail": "",
-     "count": 0
+     "type": "PullRequestReviewEvent",
+     "label": "PullRequestReviewEvent",
+     "repo": "datasette/datasette-files",
+     "at": "2026-12-21T05:08:40Z",
+     "detail": ""
+    },
+    {
+     "type": "PullRequestReviewCommentEvent",
+     "label": "PullRequestReviewCommentEvent",
+     "repo": "datasette/datasette-files",
+     "at": "2026-12-21T05:08:38Z",
+     "detail": ""
+    },
+    {
+     "type": "PullRequestReviewEvent",
+     "label": "PullRequestReviewEvent",
+     "repo": "datasette/datasette-files",
+     "at": "2026-12-21T05:06:57Z",
+     "detail": ""
+    },
+    {
+     "type": "PullRequestReviewCommentEvent",
+     "label": "PullRequestReviewCommentEvent",
+     "repo": "datasette/datasette-files",
+     "at": "2026-12-21T05:06:55Z",
+     "detail": ""
+    },
+    {
+     "type": "PullRequestEvent",
+     "label": "处理 PR",
+     "repo": "datasette/datasette-files",
+     "at": "2026-12-21T04:59:14Z",
+     "detail": "labeled · "
+    },
+    {
+     "type": "IssuesEvent",
+     "label": "处理 issue",
+     "repo": "datasette/datasette-files",
+     "at": "2026-12-21T04:54:04Z",
+     "detail": "labeled · Default BLOB storage"
+    },
+    {
+     "type": "IssuesEvent",
+     "label": "处理 issue",
+     "repo": "datasette/datasette-files",
+     "at": "2026-12-21T04:54:04Z",
+     "detail": "opened · Default BLOB storage"
+    },
+    {
+     "type": "PullRequestEvent",
+     "label": "处理 PR",
+     "repo": "datasette/datasette-files",
+     "at": "2026-12-21T04:52:19Z",
+     "detail": "opened · "
     },
     {
      "type": "PushEvent",
      "label": "推送提交",
-     "repo": "datasette/datasette-unsafe-root-for-all",
-     "at": "2026-12-18T14:51:53Z",
-     "detail": "",
-     "count": 0
-    },
-    {
-     "type": "CreateEvent",
-     "label": "新建仓库/分支",
-     "repo": "simonw/datasette-lite",
-     "at": "2026-12-19T14:46:35Z",
-     "detail": "branch npm-readme-examples"
-    },
-    {
-     "type": "PushEvent",
-     "label": "推送提交",
-     "repo": "simonw/datasette-lite",
-     "at": "2026-12-19T07:45:52Z",
-     "detail": "",
-     "count": 0
-    },
-    {
-     "type": "PushEvent",
-     "label": "推送提交",
-     "repo": "simonw/datasette-lite",
-     "at": "2026-12-19T08:01:47Z",
-     "detail": "",
-     "count": 0
-    },
-    {
-     "type": "PushEvent",
-     "label": "推送提交",
-     "repo": "simonw/datasette-lite",
-     "at": "2026-12-19T06:28:06Z",
-     "detail": "",
-     "count": 0
-    },
-    {
-     "type": "PushEvent",
-     "label": "推送提交",
-     "repo": "simonw/datasette-lite",
-     "at": "2026-12-19T07:56:49Z",
-     "detail": "",
-     "count": 0
-    },
-    {
-     "type": "PushEvent",
-     "label": "推送提交",
-     "repo": "datasette/datasette-open-data-search",
-     "at": "2026-12-18T19:54:20Z",
-     "detail": "",
-     "count": 0
-    },
-    {
-     "type": "PushEvent",
-     "label": "推送提交",
-     "repo": "simonw/datasette-lite",
-     "at": "2026-12-18T19:30:32Z",
-     "detail": "",
-     "count": 0
-    },
-    {
-     "type": "PushEvent",
-     "label": "推送提交",
-     "repo": "simonw/datasette",
-     "at": "2026-12-18T08:52:41Z",
+     "repo": "simonw/datasette.io",
+     "at": "2026-12-18T21:36:23Z",
      "detail": "",
      "count": 0
     },
@@ -237,22 +222,28 @@
      "type": "PushEvent",
      "label": "推送提交",
      "repo": "simonw/datasette-lite",
-     "at": "2026-12-18T19:26:52Z",
+     "at": "2026-12-18T19:33:57Z",
      "detail": "",
      "count": 0
     },
     {
-     "type": "PushEvent",
-     "label": "推送提交",
-     "repo": "datasette/datasette-enrichments-json",
-     "at": "2026-12-18T15:36:53Z",
-     "detail": "",
-     "count": 0
+     "type": "IssuesEvent",
+     "label": "处理 issue",
+     "repo": "datasette/datasette-files",
+     "at": "2026-12-21T01:18:38Z",
+     "detail": "labeled · New permissions model: files live in folders (not nested)"
+    },
+    {
+     "type": "IssuesEvent",
+     "label": "处理 issue",
+     "repo": "datasette/datasette-files",
+     "at": "2026-12-21T01:18:38Z",
+     "detail": "labeled · New permissions model: files live in folders (not nested)"
     }
    ],
    "ok": true,
-   "delta_stars": 3,
-   "delta_followers": 3
+   "delta_stars": 4,
+   "delta_followers": 6
   },
   {
    "login": "karpathy",
@@ -270,16 +261,16 @@
    "name": "Andrej",
    "avatar": "https://avatars.githubusercontent.com/u/241138?v=4",
    "bio": "I like to train Deep Neural Nets on large datasets.",
-   "followers": 238876,
+   "followers": 238911,
    "public_repos": 63,
-   "total_stars": 514973,
+   "total_stars": 515018,
    "repo_count": 54,
    "top_repos": [
     {
      "name": "autoresearch",
      "url": "https://github.com/karpathy/autoresearch",
      "desc": "AI agents running research on single-GPU nanochat training automatically",
-     "stars": 102652,
+     "stars": 102667,
      "lang": "Python",
      "pushed_at": "2026-03-26T00:07:37Z"
     },
@@ -287,7 +278,7 @@
      "name": "nanoGPT",
      "url": "https://github.com/karpathy/nanoGPT",
      "desc": "The simplest, fastest repository for training/finetuning medium-sized GPTs.",
-     "stars": 65756,
+     "stars": 65761,
      "lang": "Python",
      "pushed_at": "2025-11-12T19:52:34Z"
     },
@@ -295,7 +286,7 @@
      "name": "nanochat",
      "url": "https://github.com/karpathy/nanochat",
      "desc": "The best ChatGPT that $100 can buy.",
-     "stars": 61435,
+     "stars": 61442,
      "lang": "Python",
      "pushed_at": "2026-09-07T20:06:43Z"
     },
@@ -311,7 +302,7 @@
      "name": "llm.c",
      "url": "https://github.com/karpathy/llm.c",
      "desc": "LLM training in simple, raw C/CUDA",
-     "stars": 31755,
+     "stars": 31756,
      "lang": "Cuda",
      "pushed_at": "2025-06-26T17:03:40Z"
     },
@@ -319,15 +310,15 @@
      "name": "llm-council",
      "url": "https://github.com/karpathy/llm-council",
      "desc": "LLM Council works together to answer your hardest questions",
-     "stars": 27806,
+     "stars": 27815,
      "lang": "Python",
      "pushed_at": "2025-11-22T23:35:21Z"
     }
    ],
    "feed": [],
    "ok": true,
-   "delta_stars": 17,
-   "delta_followers": 34
+   "delta_stars": 45,
+   "delta_followers": 35
   },
   {
    "login": "mckaywrigley",
@@ -451,8 +442,8 @@
     }
    ],
    "ok": true,
-   "delta_stars": -1,
-   "delta_followers": 1
+   "delta_stars": 0,
+   "delta_followers": 0
   },
   {
    "login": "transitive-bullshit",
@@ -470,7 +461,7 @@
    "name": "Travis Fischer",
    "avatar": "https://avatars.githubusercontent.com/u/552829?v=4",
    "bio": "My heart is open source 💕",
-   "followers": 4614,
+   "followers": 4613,
    "public_repos": 374,
    "total_stars": 35616,
    "repo_count": 70,
@@ -618,16 +609,16 @@
    "name": "Steven Tey",
    "avatar": "https://avatars.githubusercontent.com/u/28986134?v=4",
    "bio": "building @dubinc | prev: @vercel",
-   "followers": 6199,
+   "followers": 6200,
    "public_repos": 108,
-   "total_stars": 24646,
+   "total_stars": 24645,
    "repo_count": 35,
    "top_repos": [
     {
      "name": "novel",
      "url": "https://github.com/steven-tey/novel",
      "desc": "Notion-style WYSIWYG editor with AI-powered autocompletion.",
-     "stars": 16471,
+     "stars": 16470,
      "lang": "TypeScript",
      "pushed_at": "2025-01-18T14:26:33Z"
     },
@@ -764,13 +755,13 @@
     }
    ],
    "ok": true,
-   "delta_stars": 0,
-   "delta_followers": 2
+   "delta_stars": -1,
+   "delta_followers": 1
   }
  ],
  "totals": {
   "builders": 6,
-  "stars": 728879,
+  "stars": 728950,
   "events": 41
  }
 }
