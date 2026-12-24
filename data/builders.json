@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-24T10:19:51.679871+00:00",
- "generated_at_cst": "2026-12-24 18:19 CST",
- "latest_activity_at": "2026-12-24T10:14:43Z",
+ "generated_at": "2026-12-24T18:43:22.075504+00:00",
+ "generated_at_cst": "2026-12-25 02:43 CST",
+ "latest_activity_at": "2026-12-24T15:22:46Z",
  "source": "GitHub REST API v3 (public)",
  "builders": [
   {
@@ -24,16 +24,16 @@
    "name": "Zara Zhang",
    "avatar": "https://avatars.githubusercontent.com/u/153693696?v=4",
    "bio": "AI tinkerer",
-   "followers": 15730,
+   "followers": 15736,
    "public_repos": 19,
-   "total_stars": 63417,
+   "total_stars": 63439,
    "repo_count": 18,
    "top_repos": [
     {
      "name": "frontend-slides",
      "url": "https://github.com/zarazhangrui/frontend-slides",
      "desc": "Create beautiful slides on the web using a coding agent's frontend skills",
-     "stars": 35056,
+     "stars": 35071,
      "lang": "JavaScript",
      "pushed_at": "2026-06-23T20:08:19Z"
     },
@@ -41,7 +41,7 @@
      "name": "follow-builders",
      "url": "https://github.com/zarazhangrui/follow-builders",
      "desc": "AI builders digest — monitors top AI builders on X and YouTube podcasts, remixes their content into digestible summaries. Follow builders, not influencers.",
-     "stars": 7334,
+     "stars": 7337,
      "lang": "JavaScript",
      "pushed_at": "2026-12-24T06:28:08Z"
     },
@@ -49,7 +49,7 @@
      "name": "codebase-to-course",
      "url": "https://github.com/zarazhangrui/codebase-to-course",
      "desc": "A Claude Code skill that turns any codebase into a beautiful, interactive single-page HTML course for non-technical vibe coders.",
-     "stars": 5912,
+     "stars": 5914,
      "lang": "CSS",
      "pushed_at": "2026-03-30T18:26:09Z"
     },
@@ -57,7 +57,7 @@
      "name": "beautiful-html-templates",
      "url": "https://github.com/zarazhangrui/beautiful-html-templates",
      "desc": "A library of HTML slide templates designed so any coding agent can pick the right one and produce a beautiful deck on the user's behalf, automatically.",
-     "stars": 5244,
+     "stars": 5245,
      "lang": "HTML",
      "pushed_at": "2026-06-09T23:59:37Z"
     },
@@ -73,15 +73,15 @@
      "name": "youtube-digest",
      "url": "https://github.com/zarazhangrui/youtube-digest",
      "desc": "Turn YouTube videos into deep learning resources with transcripts, bilingual translation, AI overviews, explanations, and notes. Bring your own keys.",
-     "stars": 1910,
+     "stars": 1911,
      "lang": "JavaScript",
      "pushed_at": "2026-08-27T06:04:27Z"
     }
    ],
    "feed": [],
    "ok": true,
-   "delta_stars": 41,
-   "delta_followers": 1
+   "delta_stars": 22,
+   "delta_followers": 6
   },
   {
    "login": "simonw",
@@ -99,16 +99,16 @@
    "name": "Simon Willison",
    "avatar": "https://avatars.githubusercontent.com/u/9599?v=4",
    "bio": "",
-   "followers": 18602,
+   "followers": 18613,
    "public_repos": 1008,
-   "total_stars": 40651,
+   "total_stars": 40662,
    "repo_count": 96,
    "top_repos": [
     {
      "name": "llm",
      "url": "https://github.com/simonw/llm",
      "desc": "Access large language models from the command-line",
-     "stars": 12986,
+     "stars": 12989,
      "lang": "Python",
      "pushed_at": "2026-12-14T15:48:15Z"
     },
@@ -116,7 +116,7 @@
      "name": "datasette",
      "url": "https://github.com/simonw/datasette",
      "desc": "An open source multi-tool for exploring and publishing data",
-     "stars": 11851,
+     "stars": 11853,
      "lang": "Python",
      "pushed_at": "2026-12-24T01:11:57Z"
     },
@@ -154,6 +154,13 @@
     }
    ],
    "feed": [
+    {
+     "type": "CreateEvent",
+     "label": "新建仓库/分支",
+     "repo": "simonw/asgi-gzip",
+     "at": "2026-12-23T08:55:37Z",
+     "detail": "branch weak-etag"
+    },
     {
      "type": "CreateEvent",
      "label": "新建仓库/分支",
@@ -234,18 +241,11 @@
      "repo": "datasette/datasette-agent",
      "at": "2026-12-23T11:06:46Z",
      "detail": "0.8a0"
-    },
-    {
-     "type": "PullRequestEvent",
-     "label": "处理 PR",
-     "repo": "simonw/asgi-gzip",
-     "at": "2026-12-23T08:56:34Z",
-     "detail": "labeled · "
     }
    ],
    "ok": true,
-   "delta_stars": 4,
-   "delta_followers": 13
+   "delta_stars": 11,
+   "delta_followers": 11
   },
   {
    "login": "karpathy",
@@ -263,16 +263,16 @@
    "name": "Andrej",
    "avatar": "https://avatars.githubusercontent.com/u/241138?v=4",
    "bio": "I like to train Deep Neural Nets on large datasets.",
-   "followers": 239727,
+   "followers": 239785,
    "public_repos": 63,
-   "total_stars": 515649,
+   "total_stars": 515731,
    "repo_count": 54,
    "top_repos": [
     {
      "name": "autoresearch",
      "url": "https://github.com/karpathy/autoresearch",
      "desc": "AI agents running research on single-GPU nanochat training automatically",
-     "stars": 102858,
+     "stars": 102876,
      "lang": "Python",
      "pushed_at": "2026-03-26T00:07:37Z"
     },
@@ -280,7 +280,7 @@
      "name": "nanoGPT",
      "url": "https://github.com/karpathy/nanoGPT",
      "desc": "The simplest, fastest repository for training/finetuning medium-sized GPTs.",
-     "stars": 65873,
+     "stars": 65885,
      "lang": "Python",
      "pushed_at": "2025-11-12T19:52:34Z"
     },
@@ -288,7 +288,7 @@
      "name": "nanochat",
      "url": "https://github.com/karpathy/nanochat",
      "desc": "The best ChatGPT that $100 can buy.",
-     "stars": 61505,
+     "stars": 61519,
      "lang": "Python",
      "pushed_at": "2026-09-07T20:06:43Z"
     },
@@ -296,7 +296,7 @@
      "name": "LLM101n",
      "url": "https://github.com/karpathy/LLM101n",
      "desc": "LLM101n: Let's build a Storyteller",
-     "stars": 37495,
+     "stars": 37494,
      "lang": null,
      "pushed_at": "2024-08-01T01:20:33Z"
     },
@@ -304,7 +304,7 @@
      "name": "llm.c",
      "url": "https://github.com/karpathy/llm.c",
      "desc": "LLM training in simple, raw C/CUDA",
-     "stars": 31774,
+     "stars": 31777,
      "lang": "Cuda",
      "pushed_at": "2025-06-26T17:03:40Z"
     },
@@ -312,15 +312,15 @@
      "name": "llm-council",
      "url": "https://github.com/karpathy/llm-council",
      "desc": "LLM Council works together to answer your hardest questions",
-     "stars": 27910,
+     "stars": 27919,
      "lang": "Python",
      "pushed_at": "2025-11-22T23:35:21Z"
     }
    ],
    "feed": [],
    "ok": true,
-   "delta_stars": 90,
-   "delta_followers": 48
+   "delta_stars": 82,
+   "delta_followers": 58
   },
   {
    "login": "mckaywrigley",
@@ -340,14 +340,14 @@
    "bio": "Founder, Takeoff AI. I build AI tools.",
    "followers": 7321,
    "public_repos": 66,
-   "total_stars": 50034,
+   "total_stars": 50036,
    "repo_count": 63,
    "top_repos": [
     {
      "name": "chatbot-ui",
      "url": "https://github.com/mckaywrigley/chatbot-ui",
      "desc": "AI chat for any model.",
-     "stars": 33290,
+     "stars": 33292,
      "lang": "TypeScript",
      "pushed_at": "2024-08-03T00:38:07Z"
     },
@@ -451,8 +451,8 @@
     }
    ],
    "ok": true,
-   "delta_stars": 0,
-   "delta_followers": 1
+   "delta_stars": 2,
+   "delta_followers": 0
   },
   {
    "login": "transitive-bullshit",
@@ -525,6 +525,13 @@
     }
    ],
    "feed": [
+    {
+     "type": "PullRequestEvent",
+     "label": "处理 PR",
+     "repo": "transitive-bullshit/doom-or-bloom",
+     "at": "2026-12-24T15:22:46Z",
+     "detail": "opened · "
+    },
     {
      "type": "PullRequestEvent",
      "label": "处理 PR",
@@ -601,18 +608,11 @@
      "repo": "transitive-bullshit/bird",
      "at": "2026-12-24T10:12:28Z",
      "detail": "v0.8.0"
-    },
-    {
-     "type": "PullRequestEvent",
-     "label": "处理 PR",
-     "repo": "transitive-bullshit/bird",
-     "at": "2026-12-24T10:02:10Z",
-     "detail": "merged · "
     }
    ],
    "ok": true,
    "delta_stars": 0,
-   "delta_followers": -1
+   "delta_followers": 0
   },
   {
    "login": "steven-tey",
@@ -776,13 +776,13 @@
     }
    ],
    "ok": true,
-   "delta_stars": 2,
-   "delta_followers": 1
+   "delta_stars": 0,
+   "delta_followers": 0
   }
  ],
  "totals": {
   "builders": 6,
-  "stars": 730023,
+  "stars": 730140,
   "events": 44
  }
 }
