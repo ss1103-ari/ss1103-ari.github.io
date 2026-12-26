@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-26T01:10:04.023454+00:00",
- "generated_at_cst": "2026-12-26 09:10 CST",
- "latest_activity_at": "2026-12-25T09:30:51Z",
+ "generated_at": "2026-12-26T09:56:13.992384+00:00",
+ "generated_at_cst": "2026-12-26 17:56 CST",
+ "latest_activity_at": "2026-12-26T07:18:08Z",
  "source": "GitHub REST API v3 (public)",
  "builders": [
   {
@@ -24,16 +24,16 @@
    "name": "Zara Zhang",
    "avatar": "https://avatars.githubusercontent.com/u/153693696?v=4",
    "bio": "AI tinkerer",
-   "followers": 15746,
+   "followers": 15753,
    "public_repos": 19,
-   "total_stars": 63510,
+   "total_stars": 63532,
    "repo_count": 18,
    "top_repos": [
     {
      "name": "frontend-slides",
      "url": "https://github.com/zarazhangrui/frontend-slides",
      "desc": "Create beautiful slides on the web using a coding agent's frontend skills",
-     "stars": 35121,
+     "stars": 35136,
      "lang": "JavaScript",
      "pushed_at": "2026-06-23T20:08:19Z"
     },
@@ -41,9 +41,9 @@
      "name": "follow-builders",
      "url": "https://github.com/zarazhangrui/follow-builders",
      "desc": "AI builders digest — monitors top AI builders on X and YouTube podcasts, remixes their content into digestible summaries. Follow builders, not influencers.",
-     "stars": 7341,
+     "stars": 7345,
      "lang": "JavaScript",
-     "pushed_at": "2026-12-25T06:28:22Z"
+     "pushed_at": "2026-12-26T06:26:47Z"
     },
     {
      "name": "codebase-to-course",
@@ -65,7 +65,7 @@
      "name": "lark-coding-agent-bridge",
      "url": "https://github.com/zarazhangrui/lark-coding-agent-bridge",
      "desc": "Bot that bridges Feishu/Lark messenger with a local Claude Code or Codex CLI. Streaming cards, per-chat sessions, multiple workspaces",
-     "stars": 2924,
+     "stars": 2925,
      "lang": "TypeScript",
      "pushed_at": "2026-08-31T12:16:43Z"
     },
@@ -73,15 +73,15 @@
      "name": "youtube-digest",
      "url": "https://github.com/zarazhangrui/youtube-digest",
      "desc": "Turn YouTube videos into deep learning resources with transcripts, bilingual translation, AI overviews, explanations, and notes. Bring your own keys.",
-     "stars": 1917,
+     "stars": 1919,
      "lang": "JavaScript",
      "pushed_at": "2026-08-27T06:04:27Z"
     }
    ],
    "feed": [],
    "ok": true,
-   "delta_stars": 9,
-   "delta_followers": 0
+   "delta_stars": 22,
+   "delta_followers": 7
   },
   {
    "login": "simonw",
@@ -99,16 +99,16 @@
    "name": "Simon Willison",
    "avatar": "https://avatars.githubusercontent.com/u/9599?v=4",
    "bio": "",
-   "followers": 18643,
+   "followers": 18649,
    "public_repos": 1008,
-   "total_stars": 40670,
+   "total_stars": 40677,
    "repo_count": 96,
    "top_repos": [
     {
      "name": "llm",
      "url": "https://github.com/simonw/llm",
      "desc": "Access large language models from the command-line",
-     "stars": 12988,
+     "stars": 12989,
      "lang": "Python",
      "pushed_at": "2026-12-14T15:48:15Z"
     },
@@ -116,7 +116,7 @@
      "name": "datasette",
      "url": "https://github.com/simonw/datasette",
      "desc": "An open source multi-tool for exploring and publishing data",
-     "stars": 11859,
+     "stars": 11860,
      "lang": "Python",
      "pushed_at": "2026-12-24T01:11:57Z"
     },
@@ -243,7 +243,7 @@
     }
    ],
    "ok": true,
-   "delta_stars": -2,
+   "delta_stars": 7,
    "delta_followers": 6
   },
   {
@@ -262,16 +262,16 @@
    "name": "Andrej",
    "avatar": "https://avatars.githubusercontent.com/u/241138?v=4",
    "bio": "I like to train Deep Neural Nets on large datasets.",
-   "followers": 239972,
+   "followers": 240016,
    "public_repos": 63,
-   "total_stars": 515982,
+   "total_stars": 516034,
    "repo_count": 54,
    "top_repos": [
     {
      "name": "autoresearch",
      "url": "https://github.com/karpathy/autoresearch",
      "desc": "AI agents running research on single-GPU nanochat training automatically",
-     "stars": 102939,
+     "stars": 102959,
      "lang": "Python",
      "pushed_at": "2026-03-26T00:07:37Z"
     },
@@ -279,7 +279,7 @@
      "name": "nanoGPT",
      "url": "https://github.com/karpathy/nanoGPT",
      "desc": "The simplest, fastest repository for training/finetuning medium-sized GPTs.",
-     "stars": 65916,
+     "stars": 65925,
      "lang": "Python",
      "pushed_at": "2025-11-12T19:52:34Z"
     },
@@ -287,7 +287,7 @@
      "name": "nanochat",
      "url": "https://github.com/karpathy/nanochat",
      "desc": "The best ChatGPT that $100 can buy.",
-     "stars": 61555,
+     "stars": 61559,
      "lang": "Python",
      "pushed_at": "2026-09-07T20:06:43Z"
     },
@@ -295,7 +295,7 @@
      "name": "LLM101n",
      "url": "https://github.com/karpathy/LLM101n",
      "desc": "LLM101n: Let's build a Storyteller",
-     "stars": 37491,
+     "stars": 37490,
      "lang": null,
      "pushed_at": "2024-08-01T01:20:33Z"
     },
@@ -303,7 +303,7 @@
      "name": "llm.c",
      "url": "https://github.com/karpathy/llm.c",
      "desc": "LLM training in simple, raw C/CUDA",
-     "stars": 31782,
+     "stars": 31783,
      "lang": "Cuda",
      "pushed_at": "2025-06-26T17:03:40Z"
     },
@@ -311,14 +311,14 @@
      "name": "llm-council",
      "url": "https://github.com/karpathy/llm-council",
      "desc": "LLM Council works together to answer your hardest questions",
-     "stars": 27940,
+     "stars": 27945,
      "lang": "Python",
      "pushed_at": "2025-11-22T23:35:21Z"
     }
    ],
    "feed": [],
    "ok": true,
-   "delta_stars": 42,
+   "delta_stars": 52,
    "delta_followers": 44
   },
   {
@@ -339,14 +339,14 @@
    "bio": "Founder, Takeoff AI. I build AI tools.",
    "followers": 7320,
    "public_repos": 66,
-   "total_stars": 50039,
+   "total_stars": 50037,
    "repo_count": 63,
    "top_repos": [
     {
      "name": "chatbot-ui",
      "url": "https://github.com/mckaywrigley/chatbot-ui",
      "desc": "AI chat for any model.",
-     "stars": 33293,
+     "stars": 33292,
      "lang": "TypeScript",
      "pushed_at": "2024-08-03T00:38:07Z"
     },
@@ -386,7 +386,7 @@
      "name": "chatbot-ui-lite",
      "url": "https://github.com/mckaywrigley/chatbot-ui-lite",
      "desc": "",
-     "stars": 967,
+     "stars": 966,
      "lang": "TypeScript",
      "pushed_at": "2023-04-24T23:54:23Z"
     }
@@ -450,7 +450,7 @@
     }
    ],
    "ok": true,
-   "delta_stars": 1,
+   "delta_stars": -2,
    "delta_followers": 0
   },
   {
@@ -471,7 +471,7 @@
    "bio": "My heart is open source 💕",
    "followers": 4612,
    "public_repos": 374,
-   "total_stars": 35622,
+   "total_stars": 35621,
    "repo_count": 70,
    "top_repos": [
     {
@@ -518,12 +518,49 @@
      "name": "chatgpt-twitter-bot",
      "url": "https://github.com/transitive-bullshit/chatgpt-twitter-bot",
      "desc": "Twitter bot powered by OpenAI's ChatGPT API. It's aliveeeee 🤖",
-     "stars": 753,
+     "stars": 752,
      "lang": "TypeScript",
      "pushed_at": "2024-07-22T19:49:32Z"
     }
    ],
    "feed": [
+    {
+     "type": "ReleaseEvent",
+     "label": "发布版本",
+     "repo": "transitive-bullshit/random",
+     "at": "2026-12-26T07:18:08Z",
+     "detail": "v5.8.0"
+    },
+    {
+     "type": "PullRequestEvent",
+     "label": "处理 PR",
+     "repo": "transitive-bullshit/random",
+     "at": "2026-12-26T07:16:02Z",
+     "detail": "merged · "
+    },
+    {
+     "type": "PullRequestEvent",
+     "label": "处理 PR",
+     "repo": "transitive-bullshit/random",
+     "at": "2026-12-26T07:11:44Z",
+     "detail": "opened · "
+    },
+    {
+     "type": "PushEvent",
+     "label": "推送提交",
+     "repo": "transitive-bullshit/doom-or-bloom",
+     "at": "2026-12-25T09:22:34Z",
+     "detail": "",
+     "count": 0
+    },
+    {
+     "type": "PushEvent",
+     "label": "推送提交",
+     "repo": "transitive-bullshit/bird",
+     "at": "2026-12-24T19:24:58Z",
+     "detail": "",
+     "count": 0
+    },
     {
      "type": "PushEvent",
      "label": "推送提交",
@@ -574,45 +611,10 @@
      "repo": "transitive-bullshit/bird",
      "at": "2026-12-24T10:14:29Z",
      "detail": "v0.6.0"
-    },
-    {
-     "type": "ReleaseEvent",
-     "label": "发布版本",
-     "repo": "transitive-bullshit/bird",
-     "at": "2026-12-24T10:14:27Z",
-     "detail": "v0.5.1"
-    },
-    {
-     "type": "ReleaseEvent",
-     "label": "发布版本",
-     "repo": "transitive-bullshit/bird",
-     "at": "2026-12-24T10:14:26Z",
-     "detail": "v0.5.0"
-    },
-    {
-     "type": "ReleaseEvent",
-     "label": "发布版本",
-     "repo": "transitive-bullshit/bird",
-     "at": "2026-12-24T10:14:25Z",
-     "detail": "v0.4.1"
-    },
-    {
-     "type": "ReleaseEvent",
-     "label": "发布版本",
-     "repo": "transitive-bullshit/bird",
-     "at": "2026-12-24T10:14:23Z",
-     "detail": "v0.4.0"
-    },
-    {
-     "type": "ReleaseEvent",
-     "label": "发布版本",
-     "repo": "transitive-bullshit/bird",
-     "at": "2026-12-24T10:14:22Z",
-     "detail": "v0.3.0"
     }
    ],
    "ok": true,
-   "delta_stars": 0,
+   "delta_stars": -1,
    "delta_followers": 0
   },
   {
@@ -631,7 +633,7 @@
    "name": "Steven Tey",
    "avatar": "https://avatars.githubusercontent.com/u/28986134?v=4",
    "bio": "building @dubinc | prev: @vercel",
-   "followers": 6210,
+   "followers": 6212,
    "public_repos": 108,
    "total_stars": 24650,
    "repo_count": 35,
@@ -686,6 +688,28 @@
     }
    ],
    "feed": [
+    {
+     "type": "PushEvent",
+     "label": "推送提交",
+     "repo": "dubinc/dub.link",
+     "at": "2026-12-26T06:46:30Z",
+     "detail": "",
+     "count": 0
+    },
+    {
+     "type": "PullRequestEvent",
+     "label": "处理 PR",
+     "repo": "dubinc/dub.link",
+     "at": "2026-12-26T06:46:29Z",
+     "detail": "merged · "
+    },
+    {
+     "type": "PullRequestEvent",
+     "label": "处理 PR",
+     "repo": "dubinc/dub.link",
+     "at": "2026-12-26T05:51:19Z",
+     "detail": "opened · "
+    },
     {
      "type": "MemberEvent",
      "label": "MemberEvent",
@@ -752,38 +776,16 @@
      "repo": "dubinc/docs",
      "at": "2026-12-09T19:16:53Z",
      "detail": ""
-    },
-    {
-     "type": "PushEvent",
-     "label": "推送提交",
-     "repo": "dubinc/docs",
-     "at": "2026-12-09T19:16:51Z",
-     "detail": "",
-     "count": 0
-    },
-    {
-     "type": "PullRequestEvent",
-     "label": "处理 PR",
-     "repo": "dubinc/docs",
-     "at": "2026-12-10T03:59:50Z",
-     "detail": "merged · "
-    },
-    {
-     "type": "PullRequestEvent",
-     "label": "处理 PR",
-     "repo": "dubinc/docs",
-     "at": "2026-12-10T03:59:28Z",
-     "detail": "opened · "
     }
    ],
    "ok": true,
-   "delta_stars": -1,
-   "delta_followers": 1
+   "delta_stars": 0,
+   "delta_followers": 2
   }
  ],
  "totals": {
   "builders": 6,
-  "stars": 730473,
+  "stars": 730551,
   "events": 44
  }
 }
