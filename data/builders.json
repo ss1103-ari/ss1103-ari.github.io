@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-26T17:39:41.567035+00:00",
- "generated_at_cst": "2026-12-27 01:39 CST",
+ "generated_at": "2026-12-26T21:48:18.001869+00:00",
+ "generated_at_cst": "2026-12-27 05:48 CST",
  "latest_activity_at": "2026-12-26T10:34:34Z",
  "source": "GitHub REST API v3 (public)",
  "builders": [
@@ -26,14 +26,14 @@
    "bio": "AI tinkerer",
    "followers": 15756,
    "public_repos": 19,
-   "total_stars": 63547,
+   "total_stars": 63550,
    "repo_count": 18,
    "top_repos": [
     {
      "name": "frontend-slides",
      "url": "https://github.com/zarazhangrui/frontend-slides",
      "desc": "Create beautiful slides on the web using a coding agent's frontend skills",
-     "stars": 35148,
+     "stars": 35151,
      "lang": "JavaScript",
      "pushed_at": "2026-06-23T20:08:19Z"
     },
@@ -80,8 +80,8 @@
    ],
    "feed": [],
    "ok": true,
-   "delta_stars": 15,
-   "delta_followers": 3
+   "delta_stars": 3,
+   "delta_followers": 0
   },
   {
    "login": "simonw",
@@ -99,16 +99,16 @@
    "name": "Simon Willison",
    "avatar": "https://avatars.githubusercontent.com/u/9599?v=4",
    "bio": "",
-   "followers": 18656,
+   "followers": 18661,
    "public_repos": 1008,
-   "total_stars": 40680,
+   "total_stars": 40683,
    "repo_count": 96,
    "top_repos": [
     {
      "name": "llm",
      "url": "https://github.com/simonw/llm",
      "desc": "Access large language models from the command-line",
-     "stars": 12990,
+     "stars": 12991,
      "lang": "Python",
      "pushed_at": "2026-12-14T15:48:15Z"
     },
@@ -244,7 +244,7 @@
    ],
    "ok": true,
    "delta_stars": 3,
-   "delta_followers": 7
+   "delta_followers": 5
   },
   {
    "login": "karpathy",
@@ -262,16 +262,16 @@
    "name": "Andrej",
    "avatar": "https://avatars.githubusercontent.com/u/241138?v=4",
    "bio": "I like to train Deep Neural Nets on large datasets.",
-   "followers": 240085,
+   "followers": 240169,
    "public_repos": 63,
-   "total_stars": 516125,
+   "total_stars": 516157,
    "repo_count": 54,
    "top_repos": [
     {
      "name": "autoresearch",
      "url": "https://github.com/karpathy/autoresearch",
      "desc": "AI agents running research on single-GPU nanochat training automatically",
-     "stars": 102979,
+     "stars": 102988,
      "lang": "Python",
      "pushed_at": "2026-03-26T00:07:37Z"
     },
@@ -279,7 +279,7 @@
      "name": "nanoGPT",
      "url": "https://github.com/karpathy/nanoGPT",
      "desc": "The simplest, fastest repository for training/finetuning medium-sized GPTs.",
-     "stars": 65937,
+     "stars": 65946,
      "lang": "Python",
      "pushed_at": "2025-11-12T19:52:34Z"
     },
@@ -287,7 +287,7 @@
      "name": "nanochat",
      "url": "https://github.com/karpathy/nanochat",
      "desc": "The best ChatGPT that $100 can buy.",
-     "stars": 61571,
+     "stars": 61574,
      "lang": "Python",
      "pushed_at": "2026-09-07T20:06:43Z"
     },
@@ -295,7 +295,7 @@
      "name": "LLM101n",
      "url": "https://github.com/karpathy/LLM101n",
      "desc": "LLM101n: Let's build a Storyteller",
-     "stars": 37491,
+     "stars": 37492,
      "lang": null,
      "pushed_at": "2024-08-01T01:20:33Z"
     },
@@ -311,15 +311,15 @@
      "name": "llm-council",
      "url": "https://github.com/karpathy/llm-council",
      "desc": "LLM Council works together to answer your hardest questions",
-     "stars": 27954,
+     "stars": 27958,
      "lang": "Python",
      "pushed_at": "2025-11-22T23:35:21Z"
     }
    ],
    "feed": [],
    "ok": true,
-   "delta_stars": 91,
-   "delta_followers": 69
+   "delta_stars": 32,
+   "delta_followers": 84
   },
   {
    "login": "mckaywrigley",
@@ -450,7 +450,7 @@
     }
    ],
    "ok": true,
-   "delta_stars": -1,
+   "delta_stars": 0,
    "delta_followers": 0
   },
   {
@@ -616,7 +616,7 @@
     }
    ],
    "ok": true,
-   "delta_stars": -1,
+   "delta_stars": 0,
    "delta_followers": 0
   },
   {
@@ -637,14 +637,14 @@
    "bio": "building @dubinc | prev: @vercel",
    "followers": 6212,
    "public_repos": 108,
-   "total_stars": 24650,
+   "total_stars": 24649,
    "repo_count": 35,
    "top_repos": [
     {
      "name": "novel",
      "url": "https://github.com/steven-tey/novel",
      "desc": "Notion-style WYSIWYG editor with AI-powered autocompletion.",
-     "stars": 16472,
+     "stars": 16471,
      "lang": "TypeScript",
      "pushed_at": "2025-01-18T14:26:33Z"
     },
@@ -781,13 +781,13 @@
     }
    ],
    "ok": true,
-   "delta_stars": 0,
+   "delta_stars": -1,
    "delta_followers": 0
   }
  ],
  "totals": {
   "builders": 6,
-  "stars": 730658,
+  "stars": 730695,
   "events": 44
  }
 }
