@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-25T18:42:34.940171+00:00",
- "generated_at_cst": "2026-12-26 02:42 CST",
- "latest_activity_at": "2026-12-25T08:57:27Z",
+ "generated_at": "2026-12-26T01:10:04.023454+00:00",
+ "generated_at_cst": "2026-12-26 09:10 CST",
+ "latest_activity_at": "2026-12-25T09:30:51Z",
  "source": "GitHub REST API v3 (public)",
  "builders": [
   {
@@ -26,14 +26,14 @@
    "bio": "AI tinkerer",
    "followers": 15746,
    "public_repos": 19,
-   "total_stars": 63501,
+   "total_stars": 63510,
    "repo_count": 18,
    "top_repos": [
     {
      "name": "frontend-slides",
      "url": "https://github.com/zarazhangrui/frontend-slides",
      "desc": "Create beautiful slides on the web using a coding agent's frontend skills",
-     "stars": 35113,
+     "stars": 35121,
      "lang": "JavaScript",
      "pushed_at": "2026-06-23T20:08:19Z"
     },
@@ -73,15 +73,15 @@
      "name": "youtube-digest",
      "url": "https://github.com/zarazhangrui/youtube-digest",
      "desc": "Turn YouTube videos into deep learning resources with transcripts, bilingual translation, AI overviews, explanations, and notes. Bring your own keys.",
-     "stars": 1916,
+     "stars": 1917,
      "lang": "JavaScript",
      "pushed_at": "2026-08-27T06:04:27Z"
     }
    ],
    "feed": [],
    "ok": true,
-   "delta_stars": 16,
-   "delta_followers": 6
+   "delta_stars": 9,
+   "delta_followers": 0
   },
   {
    "login": "simonw",
@@ -99,9 +99,9 @@
    "name": "Simon Willison",
    "avatar": "https://avatars.githubusercontent.com/u/9599?v=4",
    "bio": "",
-   "followers": 18637,
+   "followers": 18643,
    "public_repos": 1008,
-   "total_stars": 40672,
+   "total_stars": 40670,
    "repo_count": 96,
    "top_repos": [
     {
@@ -116,7 +116,7 @@
      "name": "datasette",
      "url": "https://github.com/simonw/datasette",
      "desc": "An open source multi-tool for exploring and publishing data",
-     "stars": 11857,
+     "stars": 11859,
      "lang": "Python",
      "pushed_at": "2026-12-24T01:11:57Z"
     },
@@ -243,8 +243,8 @@
     }
    ],
    "ok": true,
-   "delta_stars": 2,
-   "delta_followers": 11
+   "delta_stars": -2,
+   "delta_followers": 6
   },
   {
    "login": "karpathy",
@@ -262,16 +262,16 @@
    "name": "Andrej",
    "avatar": "https://avatars.githubusercontent.com/u/241138?v=4",
    "bio": "I like to train Deep Neural Nets on large datasets.",
-   "followers": 239928,
+   "followers": 239972,
    "public_repos": 63,
-   "total_stars": 515940,
+   "total_stars": 515982,
    "repo_count": 54,
    "top_repos": [
     {
      "name": "autoresearch",
      "url": "https://github.com/karpathy/autoresearch",
      "desc": "AI agents running research on single-GPU nanochat training automatically",
-     "stars": 102934,
+     "stars": 102939,
      "lang": "Python",
      "pushed_at": "2026-03-26T00:07:37Z"
     },
@@ -279,7 +279,7 @@
      "name": "nanoGPT",
      "url": "https://github.com/karpathy/nanoGPT",
      "desc": "The simplest, fastest repository for training/finetuning medium-sized GPTs.",
-     "stars": 65911,
+     "stars": 65916,
      "lang": "Python",
      "pushed_at": "2025-11-12T19:52:34Z"
     },
@@ -287,7 +287,7 @@
      "name": "nanochat",
      "url": "https://github.com/karpathy/nanochat",
      "desc": "The best ChatGPT that $100 can buy.",
-     "stars": 61544,
+     "stars": 61555,
      "lang": "Python",
      "pushed_at": "2026-09-07T20:06:43Z"
     },
@@ -303,7 +303,7 @@
      "name": "llm.c",
      "url": "https://github.com/karpathy/llm.c",
      "desc": "LLM training in simple, raw C/CUDA",
-     "stars": 31780,
+     "stars": 31782,
      "lang": "Cuda",
      "pushed_at": "2025-06-26T17:03:40Z"
     },
@@ -311,15 +311,15 @@
      "name": "llm-council",
      "url": "https://github.com/karpathy/llm-council",
      "desc": "LLM Council works together to answer your hardest questions",
-     "stars": 27934,
+     "stars": 27940,
      "lang": "Python",
      "pushed_at": "2025-11-22T23:35:21Z"
     }
    ],
    "feed": [],
    "ok": true,
-   "delta_stars": 65,
-   "delta_followers": 55
+   "delta_stars": 42,
+   "delta_followers": 44
   },
   {
    "login": "mckaywrigley",
@@ -339,14 +339,14 @@
    "bio": "Founder, Takeoff AI. I build AI tools.",
    "followers": 7320,
    "public_repos": 66,
-   "total_stars": 50038,
+   "total_stars": 50039,
    "repo_count": 63,
    "top_repos": [
     {
      "name": "chatbot-ui",
      "url": "https://github.com/mckaywrigley/chatbot-ui",
      "desc": "AI chat for any model.",
-     "stars": 33292,
+     "stars": 33293,
      "lang": "TypeScript",
      "pushed_at": "2024-08-03T00:38:07Z"
     },
@@ -450,7 +450,7 @@
     }
    ],
    "ok": true,
-   "delta_stars": 0,
+   "delta_stars": 1,
    "delta_followers": 0
   },
   {
@@ -528,6 +528,14 @@
      "type": "PushEvent",
      "label": "推送提交",
      "repo": "transitive-bullshit/doom-or-bloom",
+     "at": "2026-12-25T09:30:51Z",
+     "detail": "",
+     "count": 0
+    },
+    {
+     "type": "PushEvent",
+     "label": "推送提交",
+     "repo": "transitive-bullshit/doom-or-bloom",
      "at": "2026-12-24T22:13:46Z",
      "detail": "",
      "count": 0
@@ -601,13 +609,6 @@
      "repo": "transitive-bullshit/bird",
      "at": "2026-12-24T10:14:22Z",
      "detail": "v0.3.0"
-    },
-    {
-     "type": "ReleaseEvent",
-     "label": "发布版本",
-     "repo": "transitive-bullshit/bird",
-     "at": "2026-12-24T10:14:20Z",
-     "detail": "v0.2.0"
     }
    ],
    "ok": true,
@@ -630,16 +631,16 @@
    "name": "Steven Tey",
    "avatar": "https://avatars.githubusercontent.com/u/28986134?v=4",
    "bio": "building @dubinc | prev: @vercel",
-   "followers": 6209,
+   "followers": 6210,
    "public_repos": 108,
-   "total_stars": 24651,
+   "total_stars": 24650,
    "repo_count": 35,
    "top_repos": [
     {
      "name": "novel",
      "url": "https://github.com/steven-tey/novel",
      "desc": "Notion-style WYSIWYG editor with AI-powered autocompletion.",
-     "stars": 16473,
+     "stars": 16472,
      "lang": "TypeScript",
      "pushed_at": "2025-01-18T14:26:33Z"
     },
@@ -776,13 +777,13 @@
     }
    ],
    "ok": true,
-   "delta_stars": 0,
-   "delta_followers": 2
+   "delta_stars": -1,
+   "delta_followers": 1
   }
  ],
  "totals": {
   "builders": 6,
-  "stars": 730424,
+  "stars": 730473,
   "events": 44
  }
 }
