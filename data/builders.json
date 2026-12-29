@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-28T22:26:27.030186+00:00",
- "generated_at_cst": "2026-12-29 06:26 CST",
+ "generated_at": "2026-12-29T07:04:24.784827+00:00",
+ "generated_at_cst": "2026-12-29 15:04 CST",
  "latest_activity_at": "2026-12-28T06:55:45Z",
  "source": "GitHub REST API v3 (public)",
  "builders": [
@@ -24,16 +24,16 @@
    "name": "Zara Zhang",
    "avatar": "https://avatars.githubusercontent.com/u/153693696?v=4",
    "bio": "AI tinkerer",
-   "followers": 15773,
+   "followers": 15779,
    "public_repos": 19,
-   "total_stars": 63676,
+   "total_stars": 63690,
    "repo_count": 18,
    "top_repos": [
     {
      "name": "frontend-slides",
      "url": "https://github.com/zarazhangrui/frontend-slides",
      "desc": "Create beautiful slides on the web using a coding agent's frontend skills",
-     "stars": 35239,
+     "stars": 35252,
      "lang": "JavaScript",
      "pushed_at": "2026-06-23T20:08:19Z"
     },
@@ -41,9 +41,9 @@
      "name": "follow-builders",
      "url": "https://github.com/zarazhangrui/follow-builders",
      "desc": "AI builders digest — monitors top AI builders on X and YouTube podcasts, remixes their content into digestible summaries. Follow builders, not influencers.",
-     "stars": 7354,
+     "stars": 7353,
      "lang": "JavaScript",
-     "pushed_at": "2026-12-28T06:37:19Z"
+     "pushed_at": "2026-12-29T06:28:22Z"
     },
     {
      "name": "codebase-to-course",
@@ -57,7 +57,7 @@
      "name": "beautiful-html-templates",
      "url": "https://github.com/zarazhangrui/beautiful-html-templates",
      "desc": "A library of HTML slide templates designed so any coding agent can pick the right one and produce a beautiful deck on the user's behalf, automatically.",
-     "stars": 5257,
+     "stars": 5259,
      "lang": "HTML",
      "pushed_at": "2026-06-09T23:59:37Z"
     },
@@ -80,8 +80,8 @@
    ],
    "feed": [],
    "ok": true,
-   "delta_stars": 29,
-   "delta_followers": 5
+   "delta_stars": 14,
+   "delta_followers": 6
   },
   {
    "login": "simonw",
@@ -99,16 +99,16 @@
    "name": "Simon Willison",
    "avatar": "https://avatars.githubusercontent.com/u/9599?v=4",
    "bio": "",
-   "followers": 18705,
+   "followers": 18713,
    "public_repos": 1008,
-   "total_stars": 40701,
+   "total_stars": 40702,
    "repo_count": 96,
    "top_repos": [
     {
      "name": "llm",
      "url": "https://github.com/simonw/llm",
      "desc": "Access large language models from the command-line",
-     "stars": 12997,
+     "stars": 12998,
      "lang": "Python",
      "pushed_at": "2026-12-14T15:48:15Z"
     },
@@ -245,8 +245,8 @@
     }
    ],
    "ok": true,
-   "delta_stars": 3,
-   "delta_followers": 4
+   "delta_stars": 1,
+   "delta_followers": 8
   },
   {
    "login": "karpathy",
@@ -264,16 +264,16 @@
    "name": "Andrej",
    "avatar": "https://avatars.githubusercontent.com/u/241138?v=4",
    "bio": "I like to train Deep Neural Nets on large datasets.",
-   "followers": 240547,
+   "followers": 240601,
    "public_repos": 63,
-   "total_stars": 516620,
+   "total_stars": 516717,
    "repo_count": 54,
    "top_repos": [
     {
      "name": "autoresearch",
      "url": "https://github.com/karpathy/autoresearch",
      "desc": "AI agents running research on single-GPU nanochat training automatically",
-     "stars": 103124,
+     "stars": 103175,
      "lang": "Python",
      "pushed_at": "2026-03-26T00:07:37Z"
     },
@@ -281,7 +281,7 @@
      "name": "nanoGPT",
      "url": "https://github.com/karpathy/nanoGPT",
      "desc": "The simplest, fastest repository for training/finetuning medium-sized GPTs.",
-     "stars": 66004,
+     "stars": 66007,
      "lang": "Python",
      "pushed_at": "2025-11-12T19:52:34Z"
     },
@@ -289,7 +289,7 @@
      "name": "nanochat",
      "url": "https://github.com/karpathy/nanochat",
      "desc": "The best ChatGPT that $100 can buy.",
-     "stars": 61629,
+     "stars": 61633,
      "lang": "Python",
      "pushed_at": "2026-09-07T20:06:43Z"
     },
@@ -297,7 +297,7 @@
      "name": "LLM101n",
      "url": "https://github.com/karpathy/LLM101n",
      "desc": "LLM101n: Let's build a Storyteller",
-     "stars": 37493,
+     "stars": 37492,
      "lang": null,
      "pushed_at": "2024-08-01T01:20:33Z"
     },
@@ -305,7 +305,7 @@
      "name": "llm.c",
      "url": "https://github.com/karpathy/llm.c",
      "desc": "LLM training in simple, raw C/CUDA",
-     "stars": 31804,
+     "stars": 31808,
      "lang": "Cuda",
      "pushed_at": "2025-06-26T17:03:40Z"
     },
@@ -313,15 +313,15 @@
      "name": "llm-council",
      "url": "https://github.com/karpathy/llm-council",
      "desc": "LLM Council works together to answer your hardest questions",
-     "stars": 28005,
+     "stars": 28024,
      "lang": "Python",
      "pushed_at": "2025-11-22T23:35:21Z"
     }
    ],
    "feed": [],
    "ok": true,
-   "delta_stars": 149,
-   "delta_followers": 99
+   "delta_stars": 97,
+   "delta_followers": 54
   },
   {
    "login": "mckaywrigley",
@@ -341,14 +341,14 @@
    "bio": "Founder, Takeoff AI. I build AI tools.",
    "followers": 7321,
    "public_repos": 66,
-   "total_stars": 50035,
+   "total_stars": 50036,
    "repo_count": 63,
    "top_repos": [
     {
      "name": "chatbot-ui",
      "url": "https://github.com/mckaywrigley/chatbot-ui",
      "desc": "AI chat for any model.",
-     "stars": 33291,
+     "stars": 33292,
      "lang": "TypeScript",
      "pushed_at": "2024-08-03T00:38:07Z"
     },
@@ -452,8 +452,8 @@
     }
    ],
    "ok": true,
-   "delta_stars": -3,
-   "delta_followers": 1
+   "delta_stars": 1,
+   "delta_followers": 0
   },
   {
    "login": "transitive-bullshit",
@@ -473,7 +473,7 @@
    "bio": "My heart is open source 💕",
    "followers": 4614,
    "public_repos": 374,
-   "total_stars": 35623,
+   "total_stars": 35624,
    "repo_count": 70,
    "top_repos": [
     {
@@ -617,7 +617,7 @@
     }
    ],
    "ok": true,
-   "delta_stars": 0,
+   "delta_stars": 1,
    "delta_followers": 0
   },
   {
@@ -638,14 +638,14 @@
    "bio": "building @dubinc | prev: @vercel",
    "followers": 6212,
    "public_repos": 108,
-   "total_stars": 24652,
+   "total_stars": 24651,
    "repo_count": 35,
    "top_repos": [
     {
      "name": "novel",
      "url": "https://github.com/steven-tey/novel",
      "desc": "Notion-style WYSIWYG editor with AI-powered autocompletion.",
-     "stars": 16472,
+     "stars": 16471,
      "lang": "TypeScript",
      "pushed_at": "2025-01-18T14:26:33Z"
     },
@@ -782,13 +782,13 @@
     }
    ],
    "ok": true,
-   "delta_stars": 3,
+   "delta_stars": -1,
    "delta_followers": 0
   }
  ],
  "totals": {
   "builders": 6,
-  "stars": 731307,
+  "stars": 731420,
   "events": 44
  }
 }
