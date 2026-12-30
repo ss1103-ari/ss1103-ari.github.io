@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-30T16:59:13.666117+00:00",
- "generated_at_cst": "2026-12-31 00:59 CST",
- "latest_activity_at": "2026-12-29T21:22:21Z",
+ "generated_at": "2026-12-30T23:37:30.319684+00:00",
+ "generated_at_cst": "2026-12-31 07:37 CST",
+ "latest_activity_at": "2026-12-30T21:39:00Z",
  "source": "GitHub REST API v3 (public)",
  "builders": [
   {
@@ -26,14 +26,14 @@
    "bio": "AI tinkerer",
    "followers": 15793,
    "public_repos": 19,
-   "total_stars": 63790,
+   "total_stars": 63800,
    "repo_count": 18,
    "top_repos": [
     {
      "name": "frontend-slides",
      "url": "https://github.com/zarazhangrui/frontend-slides",
      "desc": "Create beautiful slides on the web using a coding agent's frontend skills",
-     "stars": 35319,
+     "stars": 35325,
      "lang": "JavaScript",
      "pushed_at": "2026-06-23T20:08:19Z"
     },
@@ -49,7 +49,7 @@
      "name": "codebase-to-course",
      "url": "https://github.com/zarazhangrui/codebase-to-course",
      "desc": "A Claude Code skill that turns any codebase into a beautiful, interactive single-page HTML course for non-technical vibe coders.",
-     "stars": 5938,
+     "stars": 5941,
      "lang": "CSS",
      "pushed_at": "2026-03-30T18:26:09Z"
     },
@@ -65,7 +65,7 @@
      "name": "lark-coding-agent-bridge",
      "url": "https://github.com/zarazhangrui/lark-coding-agent-bridge",
      "desc": "Bot that bridges Feishu/Lark messenger with a local Claude Code or Codex CLI. Streaming cards, per-chat sessions, multiple workspaces",
-     "stars": 2928,
+     "stars": 2929,
      "lang": "TypeScript",
      "pushed_at": "2026-08-31T12:16:43Z"
     },
@@ -80,8 +80,8 @@
    ],
    "feed": [],
    "ok": true,
-   "delta_stars": 50,
-   "delta_followers": 4
+   "delta_stars": 10,
+   "delta_followers": 0
   },
   {
    "login": "simonw",
@@ -99,16 +99,16 @@
    "name": "Simon Willison",
    "avatar": "https://avatars.githubusercontent.com/u/9599?v=4",
    "bio": "",
-   "followers": 18747,
+   "followers": 18753,
    "public_repos": 1008,
-   "total_stars": 40731,
+   "total_stars": 40738,
    "repo_count": 96,
    "top_repos": [
     {
      "name": "llm",
      "url": "https://github.com/simonw/llm",
      "desc": "Access large language models from the command-line",
-     "stars": 13003,
+     "stars": 13009,
      "lang": "Python",
      "pushed_at": "2026-12-14T15:48:15Z"
     },
@@ -116,7 +116,7 @@
      "name": "datasette",
      "url": "https://github.com/simonw/datasette",
      "desc": "An open source multi-tool for exploring and publishing data",
-     "stars": 11871,
+     "stars": 11872,
      "lang": "Python",
      "pushed_at": "2026-12-24T01:11:57Z"
     },
@@ -154,6 +154,35 @@
     }
    ],
    "feed": [
+    {
+     "type": "PushEvent",
+     "label": "推送提交",
+     "repo": "simonw/skills",
+     "at": "2026-12-29T20:03:44Z",
+     "detail": "",
+     "count": 0
+    },
+    {
+     "type": "IssuesEvent",
+     "label": "处理 issue",
+     "repo": "simonw/datasette",
+     "at": "2026-12-30T21:39:00Z",
+     "detail": "labeled · Datasette should set a single SQLite authorizer which other code can affect"
+    },
+    {
+     "type": "IssuesEvent",
+     "label": "处理 issue",
+     "repo": "simonw/datasette",
+     "at": "2026-12-30T21:38:59Z",
+     "detail": "labeled · Datasette should set a single SQLite authorizer which other code can affect"
+    },
+    {
+     "type": "IssuesEvent",
+     "label": "处理 issue",
+     "repo": "simonw/datasette",
+     "at": "2026-12-30T21:38:59Z",
+     "detail": "opened · Datasette should set a single SQLite authorizer which other code can affect"
+    },
     {
      "type": "PushEvent",
      "label": "推送提交",
@@ -213,40 +242,11 @@
      "repo": "datasette/datasette-sparklines",
      "at": "2026-12-25T08:57:27Z",
      "detail": "0.1"
-    },
-    {
-     "type": "CreateEvent",
-     "label": "新建仓库/分支",
-     "repo": "simonw/datasette",
-     "at": "2026-12-24T01:11:57Z",
-     "detail": "branch database-names"
-    },
-    {
-     "type": "PushEvent",
-     "label": "推送提交",
-     "repo": "simonw/llm-openai-via-codex",
-     "at": "2026-12-24T00:55:34Z",
-     "detail": "",
-     "count": 0
-    },
-    {
-     "type": "IssuesEvent",
-     "label": "处理 issue",
-     "repo": "datasette/pysqlite3-wasm-wheels",
-     "at": "2026-12-25T06:53:57Z",
-     "detail": "closed · Use compile time flags like ENABLE_DBSTAT_VTAB"
-    },
-    {
-     "type": "IssuesEvent",
-     "label": "处理 issue",
-     "repo": "datasette/pysqlite3-wasm-wheels",
-     "at": "2026-12-25T06:28:59Z",
-     "detail": "labeled · Use compile time flags like ENABLE_DBSTAT_VTAB"
     }
    ],
    "ok": true,
-   "delta_stars": 5,
-   "delta_followers": 13
+   "delta_stars": 7,
+   "delta_followers": 6
   },
   {
    "login": "karpathy",
@@ -264,16 +264,16 @@
    "name": "Andrej",
    "avatar": "https://avatars.githubusercontent.com/u/241138?v=4",
    "bio": "I like to train Deep Neural Nets on large datasets.",
-   "followers": 240749,
+   "followers": 240801,
    "public_repos": 63,
-   "total_stars": 517278,
+   "total_stars": 517366,
    "repo_count": 54,
    "top_repos": [
     {
      "name": "autoresearch",
      "url": "https://github.com/karpathy/autoresearch",
      "desc": "AI agents running research on single-GPU nanochat training automatically",
-     "stars": 103503,
+     "stars": 103552,
      "lang": "Python",
      "pushed_at": "2026-03-26T00:07:37Z"
     },
@@ -281,7 +281,7 @@
      "name": "nanoGPT",
      "url": "https://github.com/karpathy/nanoGPT",
      "desc": "The simplest, fastest repository for training/finetuning medium-sized GPTs.",
-     "stars": 66029,
+     "stars": 66035,
      "lang": "Python",
      "pushed_at": "2025-11-12T19:52:34Z"
     },
@@ -289,7 +289,7 @@
      "name": "nanochat",
      "url": "https://github.com/karpathy/nanochat",
      "desc": "The best ChatGPT that $100 can buy.",
-     "stars": 61683,
+     "stars": 61687,
      "lang": "Python",
      "pushed_at": "2026-09-07T20:06:43Z"
     },
@@ -305,7 +305,7 @@
      "name": "llm.c",
      "url": "https://github.com/karpathy/llm.c",
      "desc": "LLM training in simple, raw C/CUDA",
-     "stars": 31821,
+     "stars": 31822,
      "lang": "Cuda",
      "pushed_at": "2025-06-26T17:03:40Z"
     },
@@ -313,15 +313,15 @@
      "name": "llm-council",
      "url": "https://github.com/karpathy/llm-council",
      "desc": "LLM Council works together to answer your hardest questions",
-     "stars": 28055,
+     "stars": 28061,
      "lang": "Python",
      "pushed_at": "2025-11-22T23:35:21Z"
     }
    ],
    "feed": [],
    "ok": true,
-   "delta_stars": 203,
-   "delta_followers": 48
+   "delta_stars": 88,
+   "delta_followers": 52
   },
   {
    "login": "mckaywrigley",
@@ -341,14 +341,14 @@
    "bio": "Founder, Takeoff AI. I build AI tools.",
    "followers": 7322,
    "public_repos": 66,
-   "total_stars": 50027,
+   "total_stars": 50028,
    "repo_count": 63,
    "top_repos": [
     {
      "name": "chatbot-ui",
      "url": "https://github.com/mckaywrigley/chatbot-ui",
      "desc": "AI chat for any model.",
-     "stars": 33287,
+     "stars": 33288,
      "lang": "TypeScript",
      "pushed_at": "2024-08-03T00:38:07Z"
     },
@@ -466,7 +466,7 @@
     }
    ],
    "ok": true,
-   "delta_stars": -1,
+   "delta_stars": 1,
    "delta_followers": 0
   },
   {
@@ -556,60 +556,11 @@
      "detail": "closed · "
     },
     {
-     "type": "PullRequestEvent",
-     "label": "处理 PR",
-     "repo": "transitive-bullshit/dotfiles",
-     "at": "2026-12-26T10:34:34Z",
-     "detail": "merged · "
-    },
-    {
-     "type": "PullRequestEvent",
-     "label": "处理 PR",
-     "repo": "transitive-bullshit/dotfiles",
-     "at": "2026-12-26T10:32:40Z",
-     "detail": "opened · "
-    },
-    {
      "type": "ReleaseEvent",
      "label": "发布版本",
      "repo": "transitive-bullshit/random",
      "at": "2026-12-26T07:18:08Z",
      "detail": "v5.8.0"
-    },
-    {
-     "type": "PullRequestEvent",
-     "label": "处理 PR",
-     "repo": "transitive-bullshit/random",
-     "at": "2026-12-26T07:16:02Z",
-     "detail": "merged · "
-    },
-    {
-     "type": "PullRequestEvent",
-     "label": "处理 PR",
-     "repo": "transitive-bullshit/random",
-     "at": "2026-12-26T07:11:44Z",
-     "detail": "opened · "
-    },
-    {
-     "type": "PullRequestEvent",
-     "label": "处理 PR",
-     "repo": "transitive-bullshit/doom-or-bloom",
-     "at": "2026-12-24T22:13:45Z",
-     "detail": "merged · "
-    },
-    {
-     "type": "PullRequestEvent",
-     "label": "处理 PR",
-     "repo": "transitive-bullshit/doom-or-bloom",
-     "at": "2026-12-24T15:22:46Z",
-     "detail": "opened · "
-    },
-    {
-     "type": "PullRequestEvent",
-     "label": "处理 PR",
-     "repo": "transitive-bullshit/gta-6-after-hours",
-     "at": "2026-12-24T10:14:43Z",
-     "detail": "merged · "
     },
     {
      "type": "ReleaseEvent",
@@ -624,6 +575,55 @@
      "repo": "transitive-bullshit/bird",
      "at": "2026-12-24T10:14:27Z",
      "detail": "v0.5.1"
+    },
+    {
+     "type": "ReleaseEvent",
+     "label": "发布版本",
+     "repo": "transitive-bullshit/bird",
+     "at": "2026-12-24T10:14:26Z",
+     "detail": "v0.5.0"
+    },
+    {
+     "type": "ReleaseEvent",
+     "label": "发布版本",
+     "repo": "transitive-bullshit/bird",
+     "at": "2026-12-24T10:14:25Z",
+     "detail": "v0.4.1"
+    },
+    {
+     "type": "ReleaseEvent",
+     "label": "发布版本",
+     "repo": "transitive-bullshit/bird",
+     "at": "2026-12-24T10:14:23Z",
+     "detail": "v0.4.0"
+    },
+    {
+     "type": "ReleaseEvent",
+     "label": "发布版本",
+     "repo": "transitive-bullshit/bird",
+     "at": "2026-12-24T10:14:22Z",
+     "detail": "v0.3.0"
+    },
+    {
+     "type": "ReleaseEvent",
+     "label": "发布版本",
+     "repo": "transitive-bullshit/bird",
+     "at": "2026-12-24T10:14:20Z",
+     "detail": "v0.2.0"
+    },
+    {
+     "type": "ReleaseEvent",
+     "label": "发布版本",
+     "repo": "transitive-bullshit/bird",
+     "at": "2026-12-24T10:14:19Z",
+     "detail": "v0.1.1"
+    },
+    {
+     "type": "ReleaseEvent",
+     "label": "发布版本",
+     "repo": "transitive-bullshit/bird",
+     "at": "2026-12-24T10:14:18Z",
+     "detail": "v0.1.0"
     }
    ],
    "ok": true,
@@ -798,7 +798,7 @@
  ],
  "totals": {
   "builders": 6,
-  "stars": 732100,
+  "stars": 732206,
   "events": 46
  }
 }
