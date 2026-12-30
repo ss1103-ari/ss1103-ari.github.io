@@ -1,0 +1,20 @@
+{
+ "date": "2026-12-31",
+ "at": "2026-12-30T16:59:13.666117+00:00",
+ "stars": {
+  "zarazhangrui": 63790,
+  "simonw": 40731,
+  "karpathy": 517278,
+  "mckaywrigley": 50027,
+  "transitive-bullshit": 35623,
+  "steven-tey": 24651
+ },
+ "followers": {
+  "zarazhangrui": 15793,
+  "simonw": 18747,
+  "karpathy": 240749,
+  "mckaywrigley": 7322,
+  "transitive-bullshit": 4614,
+  "steven-tey": 6212
+ }
+}
