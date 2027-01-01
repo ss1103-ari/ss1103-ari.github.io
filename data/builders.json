@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T06:51:40.514524+00:00",
- "generated_at_cst": "2027-01-01 14:51 CST",
+ "generated_at": "2027-01-01T17:22:46.054620+00:00",
+ "generated_at_cst": "2027-01-02 01:22 CST",
  "latest_activity_at": "2026-12-31T00:31:28Z",
  "source": "GitHub REST API v3 (public)",
  "builders": [
@@ -24,16 +24,16 @@
    "name": "Zara Zhang",
    "avatar": "https://avatars.githubusercontent.com/u/153693696?v=4",
    "bio": "AI tinkerer",
-   "followers": 15801,
+   "followers": 15802,
    "public_repos": 19,
-   "total_stars": 63867,
+   "total_stars": 63898,
    "repo_count": 18,
    "top_repos": [
     {
      "name": "frontend-slides",
      "url": "https://github.com/zarazhangrui/frontend-slides",
      "desc": "Create beautiful slides on the web using a coding agent's frontend skills",
-     "stars": 35370,
+     "stars": 35396,
      "lang": "JavaScript",
      "pushed_at": "2026-06-23T20:08:19Z"
     },
@@ -41,7 +41,7 @@
      "name": "follow-builders",
      "url": "https://github.com/zarazhangrui/follow-builders",
      "desc": "AI builders digest — monitors top AI builders on X and YouTube podcasts, remixes their content into digestible summaries. Follow builders, not influencers.",
-     "stars": 7366,
+     "stars": 7368,
      "lang": "JavaScript",
      "pushed_at": "2027-01-01T06:29:09Z"
     },
@@ -49,7 +49,7 @@
      "name": "codebase-to-course",
      "url": "https://github.com/zarazhangrui/codebase-to-course",
      "desc": "A Claude Code skill that turns any codebase into a beautiful, interactive single-page HTML course for non-technical vibe coders.",
-     "stars": 5949,
+     "stars": 5952,
      "lang": "CSS",
      "pushed_at": "2026-03-30T18:26:09Z"
     },
@@ -80,8 +80,8 @@
    ],
    "feed": [],
    "ok": true,
-   "delta_stars": 16,
-   "delta_followers": 0
+   "delta_stars": 31,
+   "delta_followers": 1
   },
   {
    "login": "simonw",
@@ -99,16 +99,16 @@
    "name": "Simon Willison",
    "avatar": "https://avatars.githubusercontent.com/u/9599?v=4",
    "bio": "",
-   "followers": 18780,
+   "followers": 18792,
    "public_repos": 1008,
-   "total_stars": 40749,
+   "total_stars": 40753,
    "repo_count": 96,
    "top_repos": [
     {
      "name": "llm",
      "url": "https://github.com/simonw/llm",
      "desc": "Access large language models from the command-line",
-     "stars": 13010,
+     "stars": 13012,
      "lang": "Python",
      "pushed_at": "2026-12-14T15:48:15Z"
     },
@@ -116,7 +116,7 @@
      "name": "datasette",
      "url": "https://github.com/simonw/datasette",
      "desc": "An open source multi-tool for exploring and publishing data",
-     "stars": 11871,
+     "stars": 11872,
      "lang": "Python",
      "pushed_at": "2026-12-24T01:11:57Z"
     },
@@ -124,7 +124,7 @@
      "name": "shot-scraper",
      "url": "https://github.com/simonw/shot-scraper",
      "desc": "A CLI utility for taking screenshots of websites, recording video demos and scraping sites using JavaScript",
-     "stars": 2650,
+     "stars": 2651,
      "lang": "Python",
      "pushed_at": "2026-12-07T21:52:16Z"
     },
@@ -243,8 +243,8 @@
     }
    ],
    "ok": true,
-   "delta_stars": 2,
-   "delta_followers": 4
+   "delta_stars": 4,
+   "delta_followers": 12
   },
   {
    "login": "karpathy",
@@ -262,16 +262,16 @@
    "name": "Andrej",
    "avatar": "https://avatars.githubusercontent.com/u/241138?v=4",
    "bio": "I like to train Deep Neural Nets on large datasets.",
-   "followers": 240992,
+   "followers": 241062,
    "public_repos": 63,
-   "total_stars": 517708,
+   "total_stars": 517829,
    "repo_count": 54,
    "top_repos": [
     {
      "name": "autoresearch",
      "url": "https://github.com/karpathy/autoresearch",
      "desc": "AI agents running research on single-GPU nanochat training automatically",
-     "stars": 103713,
+     "stars": 103784,
      "lang": "Python",
      "pushed_at": "2026-03-26T00:07:37Z"
     },
@@ -279,7 +279,7 @@
      "name": "nanoGPT",
      "url": "https://github.com/karpathy/nanoGPT",
      "desc": "The simplest, fastest repository for training/finetuning medium-sized GPTs.",
-     "stars": 66058,
+     "stars": 66069,
      "lang": "Python",
      "pushed_at": "2025-11-12T19:52:34Z"
     },
@@ -287,7 +287,7 @@
      "name": "nanochat",
      "url": "https://github.com/karpathy/nanochat",
      "desc": "The best ChatGPT that $100 can buy.",
-     "stars": 61716,
+     "stars": 61729,
      "lang": "Python",
      "pushed_at": "2026-09-07T20:06:43Z"
     },
@@ -303,7 +303,7 @@
      "name": "llm.c",
      "url": "https://github.com/karpathy/llm.c",
      "desc": "LLM training in simple, raw C/CUDA",
-     "stars": 31833,
+     "stars": 31835,
      "lang": "Cuda",
      "pushed_at": "2025-06-26T17:03:40Z"
     },
@@ -311,15 +311,15 @@
      "name": "llm-council",
      "url": "https://github.com/karpathy/llm-council",
      "desc": "LLM Council works together to answer your hardest questions",
-     "stars": 28090,
+     "stars": 28094,
      "lang": "Python",
      "pushed_at": "2025-11-22T23:35:21Z"
     }
    ],
    "feed": [],
    "ok": true,
-   "delta_stars": 46,
-   "delta_followers": 27
+   "delta_stars": 121,
+   "delta_followers": 70
   },
   {
    "login": "mckaywrigley",
@@ -339,7 +339,7 @@
    "bio": "Founder, Takeoff AI. I build AI tools.",
    "followers": 7321,
    "public_repos": 66,
-   "total_stars": 50028,
+   "total_stars": 50029,
    "repo_count": 63,
    "top_repos": [
     {
@@ -454,17 +454,10 @@
      "repo": "TakeoffAI/agentshare-updates",
      "at": "2026-12-06T06:46:20Z",
      "detail": "v0.1.44"
-    },
-    {
-     "type": "ReleaseEvent",
-     "label": "发布版本",
-     "repo": "TakeoffAI/agentshare-updates",
-     "at": "2026-12-02T06:09:32Z",
-     "detail": "v0.1.43"
     }
    ],
    "ok": true,
-   "delta_stars": 0,
+   "delta_stars": 1,
    "delta_followers": 0
   },
   {
@@ -485,14 +478,14 @@
    "bio": "My heart is open source 💕",
    "followers": 4615,
    "public_repos": 374,
-   "total_stars": 35620,
+   "total_stars": 35619,
    "repo_count": 70,
    "top_repos": [
     {
      "name": "agentic",
      "url": "https://github.com/transitive-bullshit/agentic",
      "desc": "Your API ⇒ Paid MCP. Instantly.",
-     "stars": 18067,
+     "stars": 18065,
      "lang": "TypeScript",
      "pushed_at": "2026-02-11T04:50:03Z"
     },
@@ -524,7 +517,7 @@
      "name": "ffmpeg-concat",
      "url": "https://github.com/transitive-bullshit/ffmpeg-concat",
      "desc": "Concats a list of videos together using ffmpeg with sexy OpenGL transitions.",
-     "stars": 997,
+     "stars": 998,
      "lang": "JavaScript",
      "pushed_at": "2026-01-24T03:05:04Z"
     },
@@ -538,14 +531,6 @@
     }
    ],
    "feed": [
-    {
-     "type": "PushEvent",
-     "label": "推送提交",
-     "repo": "transitive-bullshit/skills",
-     "at": "2026-12-30T18:33:57Z",
-     "detail": "",
-     "count": 0
-    },
     {
      "type": "PullRequestEvent",
      "label": "处理 PR",
@@ -580,6 +565,13 @@
      "repo": "transitive-bullshit/bird",
      "at": "2026-12-24T10:14:26Z",
      "detail": "v0.5.0"
+    },
+    {
+     "type": "ReleaseEvent",
+     "label": "发布版本",
+     "repo": "transitive-bullshit/bird",
+     "at": "2026-12-24T10:14:25Z",
+     "detail": "v0.4.1"
     }
    ],
    "ok": true,
@@ -754,7 +746,7 @@
  ],
  "totals": {
   "builders": 6,
-  "stars": 732624,
-  "events": 40
+  "stars": 732780,
+  "events": 39
  }
 }
